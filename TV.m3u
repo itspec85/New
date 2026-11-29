@@ -1920,10 +1920,13 @@ https://ucdn.beetv.kz/bpk-tv/000004498/tve/index.m3u8
 #EXTINF:-1 tvg-id="setanta2-kz" tvg-name="Setanta Sports 2 HD KZ" tvg-logo="http://epg.one/img/2363.png" group-title="Спорт", Setanta Sports 2 HD KZ
 #EXTGRP:Спорт
 https://ucdn.beetv.kz/bpk-tv/000004499/tve/index.m3u8
+#EXTINF:-1 tvg-id="setanta2-ge" tvg-name="Setanta Sports 2 Georgia" tvg-logo="http://epg.one/img/6805.png" group-title="Спорт", Setanta Sports 2 GE
+#EXTGRP:Спорт
+http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-id="setanta3-ge" tvg-name="Setanta Sports 3 Georgia" tvg-logo="http://epg.one/img/7783.png" group-title="Спорт", Setanta Sports 3 GE
 #EXTGRP:Спорт
 http://85.117.61.84/setanta3/index.m3u8
-#EXTINF:-1 tvg-id="sky-sports-apl" tvg-name="Sky Sports Premier League [UK]" tvg-logo="http://epg.one/img/4569.png" group-title="Спорт", Sky Sports Premier League UK
+#EXTINF:-1 tvg-id="sky-sports-apl" tvg-name="Sky Sports Premier League [UK]" tvg-logo="http://epg.one/img/4569.png" group-title="Спорт", Sky Sports Premiere League UK
 #EXTGRP:Спорт
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=oObmp1dO48FmEKhyszr1rQ&e=2074209265&scheme=https
 #EXTINF:-1 tvg-id="sky-sports-tennis" tvg-name="Sky Sports Tennis [UK]" tvg-logo="http://epg.one/img/9400.png" group-title="Спорт", Sky Sports Tennis HD UK
