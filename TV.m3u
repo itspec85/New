@@ -1,5 +1,5 @@
 
-#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
+#EXTM3U url-tvg="https://epgx.net/x/8uy7rq5/epg_noarch.xml.gz"
 #EXTINF:-1 tvg-id="5kanal-karaganda" tvg-name="5 канал KZ" tvg-logo="http://epg.one/img/2643.png" group-title="Казахстан", 5 канал KZ
 #EXTGRP:Казахстан
 https://ucdn.beetv.kz/bpk-tv/000000950/tve/index.m3u8
@@ -624,7 +624,7 @@ http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000008615/tve/index.m3u8
 #EXTINF:-1 tvg-id="nostalgia" tvg-name="Ностальгия" tvg-logo="http://epg.one/img/783.png" group-title="Познавательные", Ностальгия
 #EXTGRP:Познавательные
-https://fs.uplink.kz/nostalgia/mono.m3u8?token=onlinetv2
+http://tv.ttk.mx:9195
 #EXTINF:-1 tvg-id="ntv-pravo" tvg-name="НТВ Право" tvg-logo="http://epg.one/img/1753.png" group-title="Познавательные", НТВ Право
 #EXTGRP:Познавательные
 #EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
@@ -677,7 +677,7 @@ http://stitch.teletarget.ru/vintera/perpetuummobile/index.m3u8
 http://media.16pm.ru/live/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="poexali" tvg-name="Поехали!" tvg-logo="http://epg.one/img/2350.png" group-title="Познавательные", Поехали!
 #EXTGRP:Познавательные
-https://fs.uplink.kz/poehali/mono.m3u8?token=onlinetv2
+https://ucdn.beetv.kz/bpk-tv/000002991/tve/index.m3u8
 #EXTINF:-1 tvg-id="poliottv" tvg-name="Полёт ТВ" tvg-logo="https://epg.iptvx.one/picons/poliottv.png" group-title="Познавательные", Полёт ТВ
 #EXTGRP:Познавательные
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
@@ -707,7 +707,7 @@ http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 https://ucdn.beetv.kz/bpk-tv/000002510/tve/index.m3u8
 #EXTINF:-1 tvg-id="sarafan" tvg-name="Сарафан" tvg-logo="http://epg.one/img/663.png" group-title="Познавательные", Сарафан
 #EXTGRP:Познавательные
-https://fs.uplink.kz/sarafan/mono.m3u8?token=onlinetv2
+http://tv.ttk.mx:9044
 #EXTINF:-1 tvg-name="Сити Эдем - КиноДок" tvg-logo="https://www.cityeden.info/logotv/logotip_kinodok1.png" group-title="Познавательные", Сити Эдем - КиноДок
 #EXTGRP:Познавательные
 https://cityeden.catcast.tv/content/38354/index.m3u8?password=
@@ -761,7 +761,7 @@ http://s7.merlive.am/telekafe/index.m3u8
 http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 tvg-id="tochka-otryva" tvg-name="Точка отрыва" tvg-logo="http://epg.one/img/617.png" group-title="Познавательные", Точка отрыва
 #EXTGRP:Познавательные
-https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv2
+https://ucdn.beetv.kz/bpk-tv/000003208/tve/index.m3u8
 #EXTINF:-1 tvg-id="hd-life" tvg-name="Точка РФ" tvg-logo="https://avatars.mds.yandex.net/i?id=d3b4f009021411116670c7dc32b450eb1677e5c6-3574038-images-thumbs&n=13" group-title="Познавательные", Точка РФ
 #EXTGRP:Познавательные
 http://s7.merlive.am/HDLife/index.m3u8
@@ -1040,7 +1040,7 @@ http://tv.mediacdn.ru/live/solntse/playlist_3000k.m3u8
 http://194.26.229.213/souzmultfilm/index.m3u8
 #EXTINF:-1 tvg-id="sts-kids-hd" tvg-name="СТС Kids HD" tvg-logo="http://epg.one/img/2481.png" group-title="Детские", СТС Kids
 #EXTGRP:Детские
-https://fs.uplink.kz/sts_kids/mono.m3u8?token=onlinetv2
+http://213.91.179.28:8000/play/a07g
 #EXTINF:-1 tvg-id="malysh" tvg-name="СуперГерои" tvg-logo="http://epg.one/img/2239.png" group-title="Детские", СуперГерои
 #EXTGRP:Детские
 http://109.94.1.3:8080/132/index.m3u8
@@ -1073,7 +1073,7 @@ http://s7.merlive.am/CartoonNetwork/index.m3u8
 http://kinowalk.hopto.org/myvhs_live
 #EXTINF:-1 tvg-id="da-vinci" tvg-name="Da Vinci HD" tvg-logo="http://epg.one/img/8908.png" group-title="Детские", Da Vinci HD
 #EXTGRP:Детские
-https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv2
+https://ucdn.beetv.kz/bpk-tv/000000333/tve/index.m3u8
 #EXTINF:-1 tvg-name="Disney Online" tvg-logo="https://avatars.mds.yandex.net/i?id=a0bc89886b6904601736490a6c2a3e5128206384-5617472-images-thumbs&n=13" group-title="Детские", Disney Online
 #EXTGRP:Детские
 http://kinowalk.hopto.org/kanaldisneyonline_live
@@ -1119,9 +1119,6 @@ http://185.121.1.163:8083/DomKino/index.m3u8
 #EXTINF:-1 tvg-id="domkino-int" tvg-name="Дом кино International" tvg-logo="http://epg.one/img/834.png" group-title="Кино", Дом кино International
 #EXTGRP:Кино
 https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv2
-#EXTINF:-1 tvg-id="domkino-premium" tvg-name="Дом Кино Премиум" tvg-logo="http://epg.one/img/2020.png" group-title="Кино", Дом Кино Премиум
-#EXTGRP:Кино
-https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv2
 #EXTINF:-1 tvg-id="domkino-premium" tvg-name="Дом Кино Премиум HD" tvg-logo="http://epg.one/img/2020.png" group-title="Кино", Дом Кино Премиум HD
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000002943/tve/index.m3u8
@@ -1337,7 +1334,7 @@ https://ucdn.beetv.kz/bpk-tv/000000213/tve/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000000134/tve/index.m3u8
 #EXTINF:-1 tvg-id="amedia1" tvg-name="Amedia 1" tvg-logo="http://epg.one/img/1371.png" group-title="Кино", Amedia 1
 #EXTGRP:Кино
-https://fs.uplink.kz/amedia_1/mono.m3u8?token=onlinetv2
+http://tv.ttk.mx:9155
 #EXTINF:-1 tvg-id="amedia2" tvg-name="Amedia 2" tvg-logo="http://epg.one/img/2492.png" group-title="Кино", Amedia 2
 #EXTGRP:Кино
 http://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
@@ -1868,7 +1865,7 @@ https://fs.uplink.kz/khl_prime/mono.m3u8?token=onlinetv2
 https://aegis-cloudfront-1.tubi.video/36ef2f9d-7100-4c4d-b41a-dbf41ab7e461/playlist.m3u8
 #EXTINF:-1 tvg-id="m1global" tvg-name="MMA-TV.com" tvg-logo="http://epg.one/img/2326.png" group-title="Спорт", MMA-TV.com
 #EXTGRP:Спорт
-https://fs.uplink.kz/mma/mono.m3u8?token=onlinetv2
+http://213.91.179.28:8000/play/a048
 #EXTINF:-1 tvg-id="nba-tv" tvg-name="NBA TV HD US" tvg-logo="http://epg.one/img/4587.png" group-title="Спорт", NBA TV HD US
 #EXTGRP:Спорт
 https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=tosWxEeYUB0mx8rAHJ_Pqg&e=2074209262&scheme=https
