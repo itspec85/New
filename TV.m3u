@@ -1,5 +1,5 @@
 
-#EXTM3U url-tvg="https://epgx.net/x/8uy7rq5/epg_noarch.xml.gz"
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
 #EXTINF:-1 tvg-id="5kanal-karaganda" tvg-name="5 канал KZ" tvg-logo="http://epg.one/img/2643.png" group-title="Казахстан", 5 канал KZ
 #EXTGRP:Казахстан
 https://ucdn.beetv.kz/bpk-tv/000000950/tve/index.m3u8
