@@ -968,7 +968,7 @@ http://178.134.1.158:8081/zoopark/index.m3u8
 http://s7.merlive.am/vgostyaxuskazki/index.m3u8
 #EXTINF:-1 tvg-id="detsky" tvg-name="Детский" tvg-logo="https://epg.iptvx.one/picons/detsky.png" group-title="Детские", Детский
 #EXTGRP:Детские
-http://185.46.16.239:8000/Detskiy
+https://ucdn.beetv.kz/bpk-tv/000000048/tve/index.m3u8
 #EXTINF:-1 tvg-id="detsky-mir" tvg-name="Детский мир" tvg-logo="http://epg.one/img/923.png" group-title="Детские", Детский мир
 #EXTGRP:Детские
 https://ucdn.beetv.kz/bpk-tv/000000049/tve/index.m3u8
@@ -1130,7 +1130,7 @@ https://ucdn.beetv.kz/bpk-tv/000003392/tve/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000000152/tve/index.m3u8
 #EXTINF:-1 tvg-name="Иллюзион+" tvg-logo="http://epg.one/img/2403.png" group-title="Кино", Иллюзион +
 #EXTGRP:Кино
-http://185.46.16.239:8000/Illyuzion+
+https://ucdn.beetv.kz/bpk-tv/000004582/tve/index.m3u8
 #EXTINF:-1 tvg-id="indiyskoe-kino" tvg-name="Индийское кино" tvg-logo="http://epg.one/img/798.png" group-title="Кино", ИНДИЙСКОЕ КИНО
 #EXTGRP:Кино
 http://188.113.190.12/329/index.m3u8
