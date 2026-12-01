@@ -584,7 +584,7 @@ http://195.64.140.147:10037/37
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 tvg-id="moya-planeta" tvg-name="Моя Планета" tvg-logo="http://epg.one/img/675.png" group-title="Познавательные", Моя Планета
 #EXTGRP:Познавательные
-http://185.46.16.239:8000/Planeta_HD
+http://85.117.61.84/planeta/index.m3u8
 #EXTINF:-1 tvg-id="muzhskoy" tvg-name="Мужской" tvg-logo="http://epg.one/img/2444.png" group-title="Познавательные", Мужской
 #EXTGRP:Познавательные
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
@@ -995,7 +995,7 @@ https://ucdn.beetv.kz/bpk-tv/000008003/tve/index.m3u8
 http://s7.merlive.am/mama/index.m3u8
 #EXTINF:-1 tvg-id="mult" tvg-name="Мульт" tvg-logo="http://epg.one/img/1332.png" group-title="Детские", Мульт
 #EXTGRP:Детские
-http://185.46.16.239:8000/Mir_24
+http://85.117.61.84/mult/index.m3u8
 #EXTINF:-1 tvg-name="Мультаташечки" tvg-logo="https://avatars.mds.yandex.net/i?id=ddda3e6f4fc17ed35b97275e05f144f881f368ee-10135049-images-thumbs&n=13" group-title="Детские", Мультаташечки
 #EXTGRP:Детские
 https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=xlreixIRhaDJaSYjOjrN5Q&e=2093437425&scheme=https
@@ -1151,7 +1151,7 @@ http://kino-1.catcast.tv/content/38617/index.m3u8
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=rguudX-088KMchE_oKxn4g&e=2074209221&scheme=https
 #EXTINF:-1 tvg-id="kino-tv" tvg-name="Кино ТВ" tvg-logo="http://epg.one/img/1037.png" group-title="Кино", КИНО ТВ
 #EXTGRP:Кино
-http://185.46.16.239:8000/Kino_TV
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-id="kinoboevik-kz" tvg-name="Кинобоевик KZ" tvg-logo="https://iptvx.one/picons/kinoboevik-kz.png" group-title="Кино", Кинобоевик KZ
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000008490/tve/index.m3u8
@@ -1754,7 +1754,7 @@ https://flussonic.mkpnet.ru/tv-133ecd12e3cf15b3/video.m3u8
 http://185.46.16.239:8000/Match_Igra
 #EXTINF:-1 tvg-id="match-igra" tvg-name="Матч! Игра" tvg-logo="http://epg.one/img/2050.png" group-title="Спорт", Матч! Игра HD
 #EXTGRP:Спорт
-http://185.37.150.38/test/index.m3u8
+https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
 #EXTINF:-1 tvg-id="match-planeta" tvg-name="Матч! Планета" tvg-logo="http://epg.one/img/2043.png" group-title="Спорт", Матч! Планета
 #EXTGRP:Спорт
 https://fs.uplink.kz/match_planeta/mono.m3u8?token=onlinetv2
@@ -1766,7 +1766,7 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 tvg-id="match-nash-sport" tvg-name="Матч! Страна" tvg-logo="http://epg.one/img/2042.png" group-title="Спорт", МАТЧ! СТРАНА
 #EXTGRP:Спорт
-http://185.46.16.239:8000/Match_Nash_Sport
+https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
 #EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1" tvg-logo="http://epg.one/img/2044.png" group-title="Спорт", Матч! Футбол 1
 #EXTGRP:Спорт
 http://31.148.5.241/Match_Football_1_HD/index.m3u8
@@ -1964,7 +1964,7 @@ https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=h-
 http://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
 #EXTINF:-1 tvg-id="muztv" tvg-name="Муз-ТВ" tvg-logo="http://epg.one/img/897.png" group-title="Музыка", МУЗ-ТВ
 #EXTGRP:Музыка
-http://185.46.16.239:8000/Muz_TV
+http://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8
 #EXTINF:-1 tvg-id="muztv" tvg-name="Муз-ТВ HD" tvg-logo="http://epg.one/img/897.png" group-title="Музыка", МУЗ-ТВ HD
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=uvkm0EbMiqsoxCn0iBw9wQ&e=2074209253&scheme=https
@@ -2060,7 +2060,7 @@ https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 http://flussonic.mkpnet.ru/tv-0f5fe3eb19ad83d9/video.m3u8
 #EXTINF:-1 tvg-id="tnt-music" tvg-name="FON music" tvg-logo="http://epg.one/img/680.png" group-title="Музыка", FON music
 #EXTGRP:Музыка
-http://185.46.16.239:8000/Nashe_TV
+https://flussonic.mkpnet.ru/tv-6683d71aa818d0a0/video.m3u8
 #EXTINF:-1 tvg-id="tnt-music" tvg-name="FON music" tvg-logo="http://epg.one/img/680.png" group-title="Музыка", FON music HD
 #EXTGRP:Музыка
 http://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/mono.ts.m3u8
