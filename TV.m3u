@@ -1053,6 +1053,18 @@ http://185.46.16.239:8000/Ani
 #EXTINF:-1 tvg-name="Anime" tvg-logo="https://avatars.mds.yandex.net/i?id=5590b2da72f1b453c216b0fa08bda48e6e407993-5235076-images-thumbs&n=13" group-title="Детские", Anime
 #EXTGRP:Детские
 https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=H9EGYRWJNprAB7Eu22lUaA&e=2090759003&scheme=https
+#EXTINF:-1 tvg-name="ANTENNA Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/anime/picon.png" group-title="Детские", ANTENNA Аниме
+#EXTGRP:Детские
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Детское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/detskoe/picon.png" group-title="Детские", ANTENNA Детское кино
+#EXTGRP:Детские
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Мультфильмы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png" group-title="Детские", ANTENNA Мультфильмы
+#EXTGRP:Детские
+https://live.antenna-tv.com/multfilmy/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Сказки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/skazki/picon.png" group-title="Детские", ANTENNA Сказки
+#EXTGRP:Детские
+https://live.antenna-tv.com/skazki/index.m3u8
 #EXTINF:-1 tvg-id="baby-time" tvg-name="Baby Time" tvg-logo="http://epg.one/img/9029.png" group-title="Детские", Baby Time
 #EXTGRP:Детские
 http://109.248.236.51/baby_time/video.m3u8
@@ -1674,6 +1686,8 @@ http://kinowalk.hopto.org/video_prokat_live
 #EXTINF:-1 tvg-name="Стримканал. Wfliq" tvg-logo="https://avatars.mds.yandex.net/i?id=555d891d488c5365011716af505489b85bf0170c-9044089-images-thumbs&n=13" group-title="Кинозал", Стримканал. Wfliq
 #EXTGRP:Кинозал
 http://kinowalk.hopto.org/wfliq_live
+
+
 #EXTINF:-1 tvg-name="ANTENNA Кино 2000-х" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="Кинозал", ANTENNA Кино 2000-х
 #EXTGRP:Кинозал
 https://live.antenna-tv.com/2000s/index.m3u8
@@ -1821,13 +1835,51 @@ https://live.antenna-tv.com/zhenskoe/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" group-title="Кинозал", ANTENNA Боевики
 #EXTGRP:Кинозал
 https://live.antenna-tv.com/boeviki/index.m3u8
-#EXTINF:-1 tvg-name="ANTENNA Боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boeviki/picon.png" group-title="Кинозал", ANTENNA Боевики
+#EXTINF:-1 tvg-name="ANTENNA Мелодрамы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/melodramy/picon.png" group-title="Кинозал", ANTENNA Мелодрамы
 #EXTGRP:Кинозал
-
-
-
-
-
+https://live.antenna-tv.com/melodramy/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Мюзиклы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/myuzikly/picon.png" group-title="Кинозал", ANTENNA Мюзиклы
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/myuzikly/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Советские комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskie-komedii/picon.png" group-title="Кинозал", ANTENNA Советские комедии
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/sovetskie-komedii/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Советское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/sovetskoe/picon.png" group-title="Кинозал", ANTENNA Советское кино
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/sovetskoe/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Индийское кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/indiyskoe/picon.png" group-title="Кинозал", ANTENNA Индийское кино
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/indiyskoe/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Азиатские ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" group-title="Кинозал", ANTENNA Азиатские ужасы
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Криминальные комедии" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/krimkom/picon.png" group-title="Кинозал", ANTENNA Криминальные комедии
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/krimkom/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Мистика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/mistika/picon.png" group-title="Кинозал", ANTENNA Мистика
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/mistika/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA По реальным событиям" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/realnye-sobytiya/picon.png" group-title="Кинозал", ANTENNA По реальным событиям
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Космос и будущее" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kosmos/picon.png" group-title="Кинозал", ANTENNA Космос и будущее
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kosmos/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Высокий рейтинг" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/top-rating/picon.png" group-title="Кинозал", ANTENNA Высокий рейтинг
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/top-rating/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Психологические триллеры" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/psy-trillery/picon.png" group-title="Кинозал", ANTENNA Психологические триллеры
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/psy-trillery/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Про животных" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/pro-zhivotnyh/picon.png" group-title="Кинозал", ANTENNA Про животных
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/pro-zhivotnyh/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Канада и Австралия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kanada-avstraliya/picon.png" group-title="Кинозал", ANTENNA Канада и Австралия
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kanada-avstraliya/index.m3u8
+#EXTINF:-1 tvg-name="ANTENNA Экранизации" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/ekranizacii/picon.png" group-title="Кинозал", ANTENNA Экранизации
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/ekranizacii/index.m3u8
 
 
 #EXTINF:-1 tvg-name="IPTVPLAY ВЕДЬМАК" tvg-logo="https://avatars.mds.yandex.net/i?id=f1ea773c697ed79e09de6c18f4e1ad9c_sr-4793215-images-thumbs&n=13" group-title="Кинозал", IPTVPLAY ВЕДЬМАК
