@@ -452,7 +452,7 @@ http://178.134.1.158:8081/t24/index.m3u8
 http://185.46.16.239:8000/Paramount_Comedy
 #EXTINF:-1 tvg-id="avto24" tvg-name="Авто 24" tvg-logo="http://epg.one/img/2008.png" group-title="Познавательные", Авто 24
 #EXTGRP:Познавательные
-http://185.121.1.163:8083/Avto24/index.m3u8
+http://tv.ttk.mx:9031
 #EXTINF:-1 tvg-id="avto-plus" tvg-name="Авто Плюс" tvg-logo="http://epg.one/img/153.png" group-title="Познавательные", Авто Плюс
 #EXTGRP:Познавательные
 http://s7.merlive.am/Avtoplus/index.m3u8
