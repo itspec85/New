@@ -2094,7 +2094,7 @@ http://iptv.prosto.tv:7000/ch313/video.m3u8
 
 #EXTINF:-1 tvg-id="vostok-tv" tvg-name="Восток ТВ" tvg-logo="http://epg.one/img/2353.png" group-title="Музыка", Восток ТВ
 #EXTGRP:Музыка
-http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+https://bl.rutube.ru/livestream/69c54c756c1d5e789c489398a8725835/index.m3u8?s=ceNXfUB_dL78KpGUv1COaQ&e=2096375030&scheme=https
 #EXTINF:-1 tvg-id="zhar-ptica" tvg-name="Жар Птица" tvg-logo="http://epg.one/img/2415.png" group-title="Музыка", Жар Птица
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=h-fppD9WZKbcD0ZIZls2sg&e=2074209252&scheme=https
