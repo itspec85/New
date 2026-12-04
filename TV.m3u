@@ -452,7 +452,7 @@ http://178.134.1.158:8081/t24/index.m3u8
 http://185.46.16.239:8000/Paramount_Comedy
 #EXTINF:-1 tvg-id="avto24" tvg-name="Авто 24" tvg-logo="http://epg.one/img/2008.png" group-title="Познавательные", Авто 24
 #EXTGRP:Познавательные
-http://tv.ttk.mx:9031
+https://ucdn.beetv.kz/bpk-tv/000000815/tve/index.m3u8
 #EXTINF:-1 tvg-id="avto-plus" tvg-name="Авто Плюс" tvg-logo="http://epg.one/img/153.png" group-title="Познавательные", Авто Плюс
 #EXTGRP:Познавательные
 http://s7.merlive.am/Avtoplus/index.m3u8
@@ -755,7 +755,7 @@ https://tvoetv.space/tvoetv_humor/video.m3u8
 http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="telekafe" tvg-name="Телекафе" tvg-logo="http://epg.one/img/2304.png" group-title="Познавательные", Телекафе
 #EXTGRP:Познавательные
-http://s7.merlive.am/telekafe/index.m3u8
+https://ucdn.beetv.kz/bpk-tv/000000206/tve/index.m3u8
 #EXTINF:-1 tvg-id="terra-inkognita" tvg-name="Терра Инкогнита" tvg-logo="https://epg.iptvx.one/picons/terra-inkognita.png" group-title="Познавательные", Терра Инкогнита
 #EXTGRP:Познавательные
 http://stitch.teletarget.ru/vintera/terra/index.m3u8
@@ -818,7 +818,7 @@ https://ucdn.beetv.kz/bpk-tv/000001496/tve/index.m3u8
 https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=NeJzNivWMTMXqfAf1N071w&e=2094517389&scheme=https
 #EXTINF:-1 tvg-id="euronews" tvg-name="Euronews Россия" tvg-logo="http://epg.one/img/2266.png" group-title="Познавательные", Euronews Россия
 #EXTGRP:Познавательные
-http://s7.merlive.am/EURONEWS/index.m3u8
+https://ucdn.beetv.kz/bpk-tv/000000025/tve/index.m3u8
 #EXTINF:-1 tvg-id="euronews-en" tvg-name="Euronews English" tvg-logo="http://epg.one/img/2266.png" group-title="Познавательные", Euronews English
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000002455/tve/index.m3u8
@@ -903,7 +903,10 @@ http://s7.merlive.am/rtgtv/index.m3u8
 #EXTINF:-1 tvg-id="rtg-tv" tvg-name="RTG TV" tvg-logo="http://epg.one/img/2280.png" group-title="Познавательные", RTG TV
 #EXTGRP:Познавательные
 http://s1.merlive.am/rtgtv/index.m3u8
-#EXTINF:-1 tvg-id="rtvi-usa" tvg-name="RTVI USA" tvg-logo="http://epg.one/img/2401.png" group-title="Познавательные", RTVi
+#EXTINF:-1 tvg-id="rtvi" tvg-name="RTVI Европа" tvg-logo="http://epg.one/img/2401.png" group-title="Познавательные", RTVI Европа
+#EXTGRP:Познавательные
+https://ucdn.beetv.kz/bpk-tv/000000039/tve/index.m3u8
+#EXTINF:-1 tvg-id="rtvi-usa" tvg-name="RTVI USA" tvg-logo="http://epg.one/img/2401.png" group-title="Познавательные", RTVI США
 #EXTGRP:Познавательные
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="russky-ekstrim" tvg-name="Russian Extreme HD" tvg-logo="http://epg.one/img/2497.png" group-title="Познавательные", Russian Extreme HD
@@ -959,7 +962,7 @@ http://178.134.1.158:8081/zoopark/index.m3u8
 
 #EXTINF:-1 tvg-id="v-gostiax-u-skazki" tvg-name="В гостях у сказки" tvg-logo="http://epg.one/img/2027.png" group-title="Детские", В гостях у сказки
 #EXTGRP:Детские
-http://s7.merlive.am/vgostyaxuskazki/index.m3u8
+https://ucdn.beetv.kz/bpk-tv/000002762/tve/index.m3u8
 #EXTINF:-1 tvg-id="detsky" tvg-name="Детский" tvg-logo="https://epg.iptvx.one/picons/detsky.png" group-title="Детские", Детский
 #EXTGRP:Детские
 https://ucdn.beetv.kz/bpk-tv/000000048/tve/index.m3u8
@@ -2152,9 +2155,9 @@ http://kino-1.catcast.tv/content/37739/index.m3u8
 #EXTINF:-1 tvg-id="muzykamodatv" tvg-name="ММТВ" tvg-logo="https://avatars.mds.yandex.net/i?id=5271d1db59a80f16a0e25534bcb795bdff86eee7-4743774-images-thumbs&n=13" group-title="Музыка", Музыка Мода ТВ
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=Z0uYbkYrPj4f4UsbEk-CAg&e=2074209253&scheme=https
-#EXTINF:-1 tvg-id="la-minor" tvg-name="Музыка Live" tvg-logo="https://epg.iptvx.one/picons/la-minor.png" group-title="Музыка", Музыка Live
+#EXTINF:-1 tvg-id="muzyka-pervogo" tvg-name="Музыка Первого" tvg-logo="http://epg.one/img/715.png" group-title="Музыка", Музыка Первого
 #EXTGRP:Музыка
-http://stream8.cinerama.uz/1238/tracks-v1a1/mono.m3u8
+https://ucdn.beetv.kz/bpk-tv/000000204/tve/index.m3u8
 #EXTINF:-1 tvg-name="Музыкальные клипы" tvg-logo="https://avatars.mds.yandex.net/i?id=be282ff9246cbc8d2d4ec1a8eed292bef4cf3cd5-4012465-images-thumbs&n=13" group-title="Музыка", Музыкальные клипы
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=UNKY57D7nuTncgKIq5S9Ew&e=2093437432&scheme=https
@@ -2905,9 +2908,6 @@ http://185.185.69.62:8084/hls/tuapse24.m3u8
 #EXTINF:-1 tvg-id="tuva24" tvg-name="Тува 24" tvg-logo="https://iptvx.one/picons/tuva24.png" group-title="Региональные РФ", Тува 24
 #EXTGRP:Региональные РФ
 http://tv.tuva.ru/tuva24/index.m3u8
-#EXTINF:-1 tvg-id="tugan-tel" tvg-name="Туган Тел Уфа" tvg-logo="https://iptvx.one/picons/tugan-tel.png" group-title="Региональные РФ", Туган Тел Уфа
-#EXTGRP:Региональные РФ
-https://stream8.cinerama.uz/1261/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tumenskoe-vremia" tvg-name="Тюменское время" tvg-logo="https://cdn.epg.one/img/4639.png" group-title="Региональные РФ", Тюменское Время
 #EXTGRP:Региональные РФ
 https://hls-sibinformburo.cdnvideo.ru/sibinformburo-srt/sibinformburo001/playlist.m3u8
