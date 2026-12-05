@@ -822,6 +822,18 @@ https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=9p
 #EXTINF:-1 tvg-id="foodman-club" tvg-name="Joy Cook" tvg-logo="https://avatars.mds.yandex.net/i?id=3be2313cf01994908be7c660e1cc280cd8a0d1ba-5334622-images-thumbs&n=13" group-title="Познавательные", Joy Cook
 #EXTGRP:Познавательные
 http://stitch.teletarget.ru/vintera/joycook/index.m3u8
+#EXTINF:-1 tvg-name="KADR Док" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-dok/picon.png" group-title="Познавательные", KADR Док
+#EXTGRP:Познавательные
+https://live.antenna-tv.com/kadr-dok/index.m3u8
+#EXTINF:-1 tvg-name="KADR Мир" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mir/picon.png" group-title="Познавательные", KADR Мир
+#EXTGRP:Познавательные
+https://live.antenna-tv.com/kadr-mir/index.m3u8
+#EXTINF:-1 tvg-name="KADR Наука" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-nauka/picon.png" group-title="Познавательные", KADR Наука
+#EXTGRP:Познавательные
+https://live.antenna-tv.com/kadr-nauka/index.m3u8
+#EXTINF:-1 tvg-name="KADR Природа" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priroda/picon.png" group-title="Познавательные", KADR Природа
+#EXTGRP:Познавательные
+https://live.antenna-tv.com/kadr-priroda/index.m3u8
 #EXTINF:-1 tvg-name="Kulinar TV" tvg-logo="https://bem-media.de/wp-content/uploads/Kulinar.png" group-title="Познавательные", Kulinar TV
 #EXTGRP:Познавательные
 http://api.alpaca.t62a.com/hls/9110/stream0.m3u8
@@ -1041,6 +1053,15 @@ https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
 #EXTINF:-1 tvg-name="JTX Online" tvg-logo="https://avatars.mds.yandex.net/i?id=990c233d43556f00f1c7f93bfffa9b0ba44ae70b-3693917-images-thumbs&n=13" group-title="Детские", JTX Online
 #EXTGRP:Детские
 http://kinowalk.hopto.org/jtxonline_live
+#EXTINF:-1 tvg-name="KADR Аниме" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-anime/picon.png" group-title="Детские", KADR Аниме
+#EXTGRP:Детские
+https://live.antenna-tv.com/kadr-anime/index.m3u8
+#EXTINF:-1 tvg-name="KADR Малыши" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-malyshi/picon.png" group-title="Детские", KADR Малыши
+#EXTGRP:Детские
+https://live.antenna-tv.com/kadr-malyshi/index.m3u8
+#EXTINF:-1 tvg-name="KADR Мульт" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-mult/picon.png" group-title="Детские", KADR Мульт
+#EXTGRP:Детские
+https://live.antenna-tv.com/kadr-mult/index.m3u8
 #EXTINF:-1 tvg-id="kidstv" tvg-name="Kids TV" tvg-logo="http://epg.one/img/9025.png" group-title="Детские", Kids TV HD
 #EXTGRP:Детские
 https://ucdn.beetv.kz/bpk-tv/000009373/tve/index.m3u8
