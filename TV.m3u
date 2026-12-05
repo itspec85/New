@@ -1630,6 +1630,9 @@ http://kinowalk.hopto.org/video_prokat_live
 #EXTINF:-1 tvg-name="Стримканал. Wfliq" tvg-logo="https://avatars.mds.yandex.net/i?id=555d891d488c5365011716af505489b85bf0170c-9044089-images-thumbs&n=13" group-title="Кинозал", Стримканал. Wfliq
 #EXTGRP:Кинозал
 http://kinowalk.hopto.org/wfliq_live
+#EXTINF:-1 tvg-name="ANTENNA Азиатские боевики" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-boeviki/picon.png" group-title="Кинозал", ANTENNA Азиатские боевики
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/aziatskie-boeviki/index.m3u8
 #EXTINF:-1 tvg-name="ANTENNA Азиатские ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/aziatskie-uzhasy/picon.png" group-title="Кинозал", ANTENNA Азиатские ужасы
 #EXTGRP:Кинозал
 https://live.antenna-tv.com/aziatskie-uzhasy/index.m3u8
@@ -1843,6 +1846,66 @@ http://5.188.158.65:4040/IPTVPLAYUZHASTIK.tv/video.m3u8?token=taoS0FdVq13Py0
 #EXTINF:-1 tvg-name="IPTVPLAY ФАНТАСТИКА" tvg-logo="https://avatars.mds.yandex.net/i?id=f1ea773c697ed79e09de6c18f4e1ad9c_sr-4793215-images-thumbs&n=13" group-title="Кинозал", IPTVPLAY ФАНТАСТИКА
 #EXTGRP:Кинозал
 http://5.188.158.65:4040/IPTVPLAYFANTASTIKA.tv/video.m3u8?token=taoS0FdVq13Py0
+#EXTINF:-1 tvg-name="KADR Артхаус" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-arthaus/picon.png" group-title="Кинозал", KADR Артхаус
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-arthaus/index.m3u8
+#EXTINF:-1 tvg-name="KADR Боевик" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-boevik/picon.png" group-title="Кинозал", KADR Боевик
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+#EXTINF:-1 tvg-name="KADR Болливуд" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-bollivud/picon.png" group-title="Кинозал", KADR Болливуд
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-bollivud/index.m3u8
+#EXTINF:-1 tvg-name="KADR Военное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-voennoe/picon.png" group-title="Кинозал", KADR Военное
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-voennoe/index.m3u8
+#EXTINF:-1 tvg-name="KADR Детектив" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-detektiv/picon.png" group-title="Кинозал", KADR Детектив
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-detektiv/index.m3u8
+#EXTINF:-1 tvg-name="KADR История" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-istoriya/picon.png" group-title="Кинозал", KADR История
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-istoriya/index.m3u8
+#EXTINF:-1 tvg-name="KADR Кино" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kino/picon.png" group-title="Кинозал", KADR Кино
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-kino/index.m3u8
+#EXTINF:-1 tvg-name="KADR Комедия" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-komediya/picon.png" group-title="Кинозал", KADR Комедия
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-komediya/index.m3u8
+#EXTINF:-1 tvg-name="KADR Культ" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-kult/picon.png" group-title="Кинозал", KADR Культ
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-kult/index.m3u8
+#EXTINF:-1 tvg-name="KADR Мелодрама" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-melodrama/picon.png" group-title="Кинозал", KADR Мелодрама
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-melodrama/index.m3u8
+#EXTINF:-1 tvg-name="KADR Новинки" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-novinki/picon.png" group-title="Кинозал", KADR Новинки
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-novinki/index.m3u8
+#EXTINF:-1 tvg-name="KADR Приключения" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-priklyucheniya/picon.png" group-title="Кинозал", KADR Приключения
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-name="KADR Родное" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-rodnoe/picon.png" group-title="Кинозал", KADR Родное
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-rodnoe/index.m3u8
+#EXTINF:-1 tvg-name="KADR Семья" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-semya/picon.png" group-title="Кинозал", KADR Семья
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-semya/index.m3u8
+#EXTINF:-1 tvg-name="KADR Советское" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-sovetskoe/picon.png" group-title="Кинозал", KADR Советское
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-sovetskoe/index.m3u8
+#EXTINF:-1 tvg-name="KADR Триллер" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-triller/picon.png" group-title="Кинозал", KADR Триллер
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-triller/index.m3u8
+#EXTINF:-1 tvg-name="KADR Турция" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-turciya/picon.png" group-title="Кинозал", KADR Турция
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-turciya/index.m3u8
+#EXTINF:-1 tvg-name="KADR Ужасы" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-uzhasy/picon.png" group-title="Кинозал", KADR Ужасы
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-uzhasy/index.m3u8
+#EXTINF:-1 tvg-name="KADR Фантастика" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-fantastika/picon.png" group-title="Кинозал", KADR Фантастика
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-fantastika/index.m3u8
+#EXTINF:-1 tvg-name="KADR Хиты" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-hity/picon.png" group-title="Кинозал", KADR Хиты
+#EXTGRP:Кинозал
+https://live.antenna-tv.com/kadr-hity/index.m3u8
 
 
 
