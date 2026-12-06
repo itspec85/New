@@ -1426,6 +1426,9 @@ https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=qO
 #EXTINF:-1 tvg-name="Рутюб. Детективы каждый день" tvg-logo="https://avatars.mds.yandex.net/i?id=b9eaeb4c8baa28d03cb5b931986fa06bd0d58abe-5031045-images-thumbs&n=13" group-title="Кинозал", Рутюб. Детективы каждый день
 #EXTGRP:Кинозал
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=GafXsInh08C6Y29YFK5IdA&e=2088030690&scheme=https
+#EXTINF:-1 tvg-name="Рутюб. Дорамач" tvg-logo="https://avatars.mds.yandex.net/i?id=83126455c95d139f5f83cb2020c0976866341b69-5865917-images-thumbs&n=13" group-title="Кинозал", Рутюб. Дорамач
+#EXTGRP:Кинозал
+https://bl.rutube.ru/livestream/566a7c0d905a03713f73bbb1da10a727/index.m3u8?s=VLEwxHCSr4zv5yv2keovNw&e=2096461406&scheme=https
 #EXTINF:-1 tvg-name="Рутюб. Дорамы" tvg-logo="https://avatars.mds.yandex.net/i?id=83126455c95d139f5f83cb2020c0976866341b69-5865917-images-thumbs&n=13" group-title="Кинозал", Рутюб. Дорамы
 #EXTGRP:Кинозал
 https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=NBfAGF19b_3k9ZoIH0_hYQ&e=2090758999&scheme=https
