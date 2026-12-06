@@ -200,7 +200,7 @@ http://flussonic.mkpnet.ru/tv-1bc5d712ea5ace74/video.m3u8
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=e7Y-JU7UbY8DOv4ZcEY11A&e=2093437414&scheme=https
 #EXTINF:-1 tvg-id="ntv-mir" tvg-name="НТВ Мир" tvg-logo="http://epg.one/img/7258.png" group-title="Россия", НТВ Мир
 #EXTGRP:Россия
-http://85.117.61.97:8000/play/a01u/index.m3u8
+https://ucdn.beetv.kz/bpk-tv/000000079/tve/index.m3u8
 #EXTINF:-1 tvg-id="otr" tvg-name="ОТР" tvg-logo="http://epg.one/img/1000.png" group-title="Россия", ОТР
 #EXTGRP:Россия
 http://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
