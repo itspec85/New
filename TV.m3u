@@ -438,6 +438,9 @@ http://vod.tuva.ru/tnt/index.m3u8
 
 
 
+#EXTINF:-1 tvg-name="1авто" tvg-logo="https://avatars.mds.yandex.net/i?id=2de3c2f0a6636b12469df664e97a260b613c9408-5410274-images-thumbs&n=13" group-title="Познавательные", 1авто
+#EXTGRP:Познавательные
+https://hls.goodgame.ru/hls/206355.m3u8
 #EXTINF:-1 tvg-id="texno-24" tvg-name="24 Техно" tvg-logo="http://epg.one/img/2762.png" group-title="Познавательные", 24 Техно
 #EXTGRP:Познавательные
 http://178.134.1.158:8081/t24/index.m3u8
@@ -543,6 +546,9 @@ http://cdn-01.bonus-tv.ru/Kaleidoskop_edge/index.m3u8
 #EXTINF:-1 tvg-id="kvn-tv" tvg-name="КВН ТВ" tvg-logo="http://epg.one/img/1700.png" group-title="Познавательные", КВН ТВ
 #EXTGRP:Познавательные
 https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv2
+#EXTINF:-1 tvg-id="klukva" tvg-name="Клюква ТВ" tvg-logo="https://avatars.mds.yandex.net/i?id=2432602a6d747fd1cb9fc0a64a21bcdafcf1315a-5332718-images-thumbs&n=13" group-title="Познавательные", Клюква ТВ
+#EXTGRP:Познавательные
+https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
 #EXTINF:-1 tvg-id="kongresstv" tvg-name="Конгресс ТВ HD" tvg-logo="http://epg.one/img/9078.png" group-title="Познавательные", Конгресс ТВ HD
 #EXTGRP:Познавательные
 https://live-4.otcnet.ru/504/135/1080p/index.m3u8
@@ -1056,6 +1062,9 @@ http://kinowalk.hopto.org/foxkids_remastered_live
 #EXTINF:-1 tvg-id="gulli-girl" tvg-name="Gulli" tvg-logo="http://epg.one/img/810.png" group-title="Детские", Gulli
 #EXTGRP:Детские
 https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
+#EXTINF:-1 tvg-name="IPTVPLAY МультСказки" tvg-logo="https://avatars.mds.yandex.net/i?id=f1ea773c697ed79e09de6c18f4e1ad9c_sr-4793215-images-thumbs&n=13" group-title="Детские", IPTVPLAY МультСказки
+#EXTGRP:Детские
+http://5.188.158.65:4040/IPTVPLAYMultSkazki.tv/video.m3u8?token=taoS0FdVq13Py0
 #EXTINF:-1 tvg-name="JTX Online" tvg-logo="https://avatars.mds.yandex.net/i?id=990c233d43556f00f1c7f93bfffa9b0ba44ae70b-3693917-images-thumbs&n=13" group-title="Детские", JTX Online
 #EXTGRP:Детские
 http://kinowalk.hopto.org/jtxonline_live
