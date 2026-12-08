@@ -1965,7 +1965,7 @@ http://tv.tuva.ru/machtv/index.m3u8
 https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=OPWhHjvzFdhW_V7TfzG1TQ&e=2074209261&scheme=https
 #EXTINF:-1 tvg-id="match-arena" tvg-name="Матч! Арена" tvg-logo="http://epg.one/img/2003.png" group-title="Спорт", Матч! Арена
 #EXTGRP:Спорт
-https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
+http://185.46.16.239:8000/Match_Arena
 #EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец" tvg-logo="http://epg.one/img/2054.png" group-title="Спорт", Матч! Боец
 #EXTGRP:Спорт
 https://flussonic.mkpnet.ru/tv-133ecd12e3cf15b3/video.m3u8
@@ -1975,9 +1975,9 @@ http://tv.ttk.mx:9107
 #EXTINF:-1 tvg-id="match-igra" tvg-name="Матч! Игра" tvg-logo="http://epg.one/img/2050.png" group-title="Спорт", Матч! Игра
 #EXTGRP:Спорт
 http://185.46.16.239:8000/Match_Igra
-#EXTINF:-1 tvg-id="match-igra" tvg-name="Матч! Игра" tvg-logo="http://epg.one/img/2050.png" group-title="Спорт", Матч! Игра HD
+#EXTINF:-1 tvg-id="match-igra" tvg-name="Матч! Игра HD" tvg-logo="http://epg.one/img/2050.png" group-title="Спорт", Матч! Игра HD
 #EXTGRP:Спорт
-https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
+http://185.37.150.38/test/index.m3u8
 #EXTINF:-1 tvg-id="match-planeta" tvg-name="Матч! Планета" tvg-logo="http://epg.one/img/2043.png" group-title="Спорт", Матч! Планета
 #EXTGRP:Спорт
 http://195.64.140.147:10104/104
@@ -1989,7 +1989,7 @@ http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 tvg-id="match-nash-sport" tvg-name="Матч! Страна" tvg-logo="http://epg.one/img/2042.png" group-title="Спорт", МАТЧ! СТРАНА
 #EXTGRP:Спорт
-https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
+http://185.46.16.239:8000/Match_Nash_Sport
 #EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1" tvg-logo="http://epg.one/img/2044.png" group-title="Спорт", Матч! Футбол 1
 #EXTGRP:Спорт
 http://31.148.5.241/Match_Football_1_HD/index.m3u8
@@ -2004,7 +2004,7 @@ http://31.148.5.241/Match_Football_2_HD/index.m3u8
 http://tv.ttk.mx:9111
 #EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3" tvg-logo="http://epg.one/img/2005.png" group-title="Спорт", Матч! Футбол 3
 #EXTGRP:Спорт
-http://31.148.5.241/Match_Football_3_HD/index.m3u8
+http://185.57.68.33/110/index.m3u8
 #EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3 HD" tvg-logo="http://epg.one/img/2005.png" group-title="Спорт", Матч! Футбол 3 HD
 #EXTGRP:Спорт
 http://176.100.46.245:90/matchfootball3/index.m3u8
@@ -2055,7 +2055,7 @@ https://ucdn.beetv.kz/bpk-tv/000002479/tve/index.m3u8
 http://31.148.5.241/Eurosport_2_HD/index.m3u8
 #EXTINF:-1 tvg-id="extreme-sports" tvg-name="Extreme Sports" tvg-logo="http://epg.one/img/2053.png" group-title="Спорт", Extreme Sports
 #EXTGRP:Спорт
-https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+http://176.113.48.221:8986/27
 #EXTINF:-1 tvg-id="fastfunbox-hd" tvg-name="Fast&FunBox HD" tvg-logo="http://epg.one/img/2362.png" group-title="Спорт", Fast&FunBox HD
 #EXTGRP:Спорт
 https://iptv.prosto.tv/ch120/tracks-v2a1/mono.m3u8?live=1&amp;ip=178.136.40.86&amp;id=921233&amp;secret=9szoe89y&amp;21yo=0&amp;e=1783249561&amp;st=-CNEhLDi2VkEY_caCemBGQ
@@ -2085,7 +2085,7 @@ http://85.117.61.84/khl/index.m3u8
 http://195.64.140.147:10109/109
 #EXTINF:-1 tvg-id="mlb-network-us" tvg-name="MLB Network HD CA" tvg-logo="http://epg.one/img/3654.png" group-title="Спорт", MLB Network HD CA
 #EXTGRP:Спорт
-https://aegis-cloudfront-1.tubi.video/36ef2f9d-7100-4c4d-b41a-dbf41ab7e461/playlist.m3u8
+https://d1yqxv6gx128ca.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mmpgjr4zitcp0/1c0779a1-6071-4567-bb6d-eb836733b12a/2.m3u8
 #EXTINF:-1 tvg-id="m1global" tvg-name="MMA-TV.com" tvg-logo="http://epg.one/img/2326.png" group-title="Спорт", MMA-TV.com
 #EXTGRP:Спорт
 http://213.91.179.28:8000/play/a048
