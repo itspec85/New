@@ -1236,7 +1236,7 @@ http://185.46.16.239:8000/Russkiy_Illyuzion
 https://ucdn.beetv.kz/bpk-tv/000004207/tve/index.m3u8
 #EXTINF:-1 tvg-id="russky-roman" tvg-name="Русский роман" tvg-logo="http://epg.one/img/401.png" group-title="Кино", Русский роман
 #EXTGRP:Кино
-http://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
+http://85.117.61.84/rusroman/index.m3u8
 #EXTINF:-1 tvg-id="sapfir" tvg-name="Сапфир" tvg-logo="http://epg.one/img/7315.png" group-title="Кино", Сапфир
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000008135/tve/index.m3u8
@@ -1284,10 +1284,10 @@ https://ucdn.beetv.kz/bpk-tv/000000134/tve/index.m3u8
 http://tv.ttk.mx:9155
 #EXTINF:-1 tvg-id="amedia2" tvg-name="Amedia 2" tvg-logo="http://epg.one/img/2492.png" group-title="Кино", Amedia 2
 #EXTGRP:Кино
-http://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
+http://176.113.48.221:8986/128
 #EXTINF:-1 tvg-id="amedia-hit" tvg-name="Amedia Hit" tvg-logo="http://epg.one/img/2007.png" group-title="Кино", Amedia Hit
 #EXTGRP:Кино
-https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+http://85.117.61.97:8000/play/a015/index.m3u8
 #EXTINF:-1 tvg-id="amedia-premium" tvg-name="Amedia Premium" tvg-logo="http://epg.one/img/1372.png" group-title="Кино", Amedia Premium
 #EXTGRP:Кино
 http://85.117.61.97:8000/play/a013/index.m3u8
@@ -1374,13 +1374,13 @@ https://ucdn.beetv.kz/bpk-tv/000003910/tve/index.m3u8
 https://live-hls-viasat-secure-flus.cdnvideo.ru/viasat/Romantika_HD.smil/playlist.m3u8?e=1796794550&md5=P3EX7wLUh6zE5G-cB-q6uw
 #EXTINF:-1 tvg-id="vip-comedy" tvg-name="viju+ Comedy HD" tvg-logo="http://epg.one/img/1011.png" group-title="Кино", Viju+ Comedy HD
 #EXTGRP:Кино
-http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+https://ucdn.beetv.kz/bpk-tv/000000870/tve/index.m3u8
 #EXTINF:-1 tvg-id="vip-megahit" tvg-name="viju+ Megahit HD" tvg-logo="http://epg.one/img/1012.png" group-title="Кино", Viju+ Megahit HD
 #EXTGRP:Кино
-http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+https://ucdn.beetv.kz/bpk-tv/000000869/tve/index.m3u8
 #EXTINF:-1 tvg-id="vip-premiere" tvg-name="viju+ Premiere HD" tvg-logo="http://epg.one/img/1013.png" group-title="Кино", Viju+ Premiere HD
 #EXTGRP:Кино
-http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+https://ucdn.beetv.kz/bpk-tv/000000868/tve/index.m3u8
 #EXTINF:-1 tvg-id="vip-serial" tvg-name="viju+ Serial HD" tvg-logo="http://epg.one/img/2838.png" group-title="Кино", Viju+ Serial HD
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000004375/tve/index.m3u8
