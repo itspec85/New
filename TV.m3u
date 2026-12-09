@@ -1968,7 +1968,7 @@ https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=OP
 http://185.46.16.239:8000/Match_Arena
 #EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец" tvg-logo="http://epg.one/img/2054.png" group-title="Спорт", Матч! Боец
 #EXTGRP:Спорт
-https://flussonic.mkpnet.ru/tv-133ecd12e3cf15b3/video.m3u8
+http://91.205.196.7:8000/play/a02s
 #EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец" tvg-logo="http://epg.one/img/2054.png" group-title="Спорт", Матч! Боец (резерв)
 #EXTGRP:Спорт
 http://tv.ttk.mx:9107
@@ -1980,25 +1980,25 @@ http://185.46.16.239:8000/Match_Igra
 http://185.37.150.38/test/index.m3u8
 #EXTINF:-1 tvg-id="match-planeta" tvg-name="Матч! Планета" tvg-logo="http://epg.one/img/2043.png" group-title="Спорт", Матч! Планета
 #EXTGRP:Спорт
-http://195.64.140.147:10104/104
+http://91.205.196.7:8000/play/a02u
 #EXTINF:-1 tvg-id="match-premier" tvg-name="Матч! Премьер" tvg-logo="http://epg.one/img/2250.png" group-title="Спорт", МАТЧ ПРЕМЬЕР
 #EXTGRP:Спорт
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 #EXTINF:-1 tvg-id="match-premier" tvg-name="Матч! Премьер" tvg-logo="http://epg.one/img/2250.png" group-title="Спорт", МАТЧ ПРЕМЬЕР (резерв)
 #EXTGRP:Спорт
-https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
+http://91.205.196.7:8000/play/a03l
 #EXTINF:-1 tvg-id="match-nash-sport" tvg-name="Матч! Страна" tvg-logo="http://epg.one/img/2042.png" group-title="Спорт", МАТЧ! СТРАНА
 #EXTGRP:Спорт
 http://185.46.16.239:8000/Match_Nash_Sport
 #EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1" tvg-logo="http://epg.one/img/2044.png" group-title="Спорт", Матч! Футбол 1
 #EXTGRP:Спорт
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
+http://91.205.196.7:8000/play/a02z
 #EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1 HD" tvg-logo="http://epg.one/img/2044.png" group-title="Спорт", Матч! Футбол 1 HD
 #EXTGRP:Спорт
 http://tv.ttk.mx:9114
 #EXTINF:-1 tvg-id="match-football2" tvg-name="Матч! Футбол 2" tvg-logo="http://epg.one/img/1042.png" group-title="Спорт", Матч! Футбол 2
 #EXTGRP:Спорт
-http://31.148.5.241/Match_Football_2_HD/index.m3u8
+http://91.205.196.7:8000/play/a030
 #EXTINF:-1 tvg-id="match-football2" tvg-name="Матч! Футбол 2 HD" tvg-logo="http://epg.one/img/1042.png" group-title="Спорт", Матч! Футбол 2 HD
 #EXTGRP:Спорт
 http://tv.ttk.mx:9111
@@ -2026,9 +2026,6 @@ https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="cbc-sport" tvg-name="CBC Sport" tvg-logo="http://epg.one/img/2636.png" group-title="Спорт", CBC Sport AZ
 #EXTGRP:Спорт
 http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380862&extension=ts
-#EXTINF:-1 tvg-name="DAZN RingSide" tvg-logo="https://avatars.mds.yandex.net/i?id=2f129d551c512dfaa59fbb04b62b22cc1058685e-16331225-images-thumbs&n=13" group-title="Спорт", DAZN RingSide
-#EXTGRP:Спорт
-https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
 #EXTINF:-1 tvg-id="digisport1" tvg-name="DIGI Sport 1 HD RO" tvg-logo="http://epg.one/img/2907.png" group-title="Спорт", DIGI Sport 1 HD RO
 #EXTGRP:Спорт
 http://91.201.172.14:35005
@@ -2046,13 +2043,13 @@ http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000002478/tve/index.m3u8
 #EXTINF:-1 tvg-id="eurosport1" tvg-name="Eurosport 1 HD" tvg-logo="http://epg.one/img/2052.png" group-title="Спорт", Eurosport 1 HD
 #EXTGRP:Спорт
-http://31.148.5.241/Eurosport_1_HD/index.m3u8
+http://91.205.196.7:8000/play/a02v
 #EXTINF:-1 tvg-id="eurosport2" tvg-name="Eurosport 2" tvg-logo="http://epg.one/img/4313.png" group-title="Спорт", Eurosport 2
 #EXTGRP:Спорт
 https://ucdn.beetv.kz/bpk-tv/000002479/tve/index.m3u8
 #EXTINF:-1 tvg-id="eurosport2" tvg-name="Eurosport 2 HD" tvg-logo="http://epg.one/img/4313.png" group-title="Спорт", Eurosport 2 HD
 #EXTGRP:Спорт
-http://31.148.5.241/Eurosport_2_HD/index.m3u8
+http://91.205.196.7:8000/play/a02w
 #EXTINF:-1 tvg-id="extreme-sports" tvg-name="Extreme Sports" tvg-logo="http://epg.one/img/2053.png" group-title="Спорт", Extreme Sports
 #EXTGRP:Спорт
 http://176.113.48.221:8986/27
@@ -2187,7 +2184,7 @@ https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=h-
 https://cdn.rostelekom-cdn.sbs/live/HQgR4LbldYobdwXy.m3u8
 #EXTINF:-1 tvg-id="muztv" tvg-name="Муз-ТВ" tvg-logo="http://epg.one/img/897.png" group-title="Музыка", МУЗ-ТВ
 #EXTGRP:Музыка
-http://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8
+http://185.46.16.239:8000/Muz_TV
 #EXTINF:-1 tvg-id="muztv" tvg-name="Муз-ТВ HD" tvg-logo="http://epg.one/img/897.png" group-title="Музыка", МУЗ-ТВ HD
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=uvkm0EbMiqsoxCn0iBw9wQ&e=2074209253&scheme=https
@@ -2211,7 +2208,7 @@ https://ucdn.beetv.kz/bpk-tv/000000204/tve/index.m3u8
 https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=UNKY57D7nuTncgKIq5S9Ew&e=2093437432&scheme=https
 #EXTINF:-1 tvg-id="o2tv" tvg-name="О2 ТВ" tvg-logo="http://epg.one/img/2412.png" group-title="Музыка", О2 ТВ
 #EXTGRP:Музыка
-https://flussonic.mkpnet.ru/tv-0294ab1062723c48/video.m3u8
+http://tv.ttk.mx:9059
 #EXTINF:-1 tvg-name="Первый музыкальный BY" tvg-logo="http://epg.one/img/5365.png" group-title="Музыка", Первый музыкальный BY
 #EXTGRP:Музыка
 http://hz1.teleport.cc/HLS/HD.m3u8
@@ -2277,7 +2274,7 @@ https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8
 http://flussonic.mkpnet.ru/tv-0f5fe3eb19ad83d9/video.m3u8
 #EXTINF:-1 tvg-id="tnt-music" tvg-name="FON music" tvg-logo="http://epg.one/img/680.png" group-title="Музыка", FON music
 #EXTGRP:Музыка
-https://flussonic.mkpnet.ru/tv-6683d71aa818d0a0/video.m3u8
+http://185.46.16.239:8000/Nashe_TV
 #EXTINF:-1 tvg-id="tnt-music" tvg-name="FON music" tvg-logo="http://epg.one/img/680.png" group-title="Музыка", FON music HD
 #EXTGRP:Музыка
 http://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/mono.ts.m3u8
@@ -2335,6 +2332,9 @@ https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="PowerTürk Taptaze" tvg-logo="https://avatars.mds.yandex.net/i?id=8f62acd14defc8a5f65648d9b41d2e78163b3701-3689559-images-thumbs&n=13" group-title="Музыка", PowerTürk Taptaze
 #EXTGRP:Музыка
 https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Qmusic" tvg-logo="https://avatars.mds.yandex.net/i?id=8f872ec51e438afb20c0f6a0c85ee2a65c549211-12980749-images-thumbs&n=13" group-title="Музыка", Qmusic
+#EXTGRP:Музыка
+http://timeshift.arpinet.am/233/index.m3u8
 #EXTINF:-1 tvg-id="retro-music-cz" tvg-name="Retro Music TV" tvg-logo="http://epg.one/img/5380.png" group-title="Музыка", RETRO TV
 #EXTGRP:Музыка
 rtmp://stream.mediawork.cz/retrotv/retrotvHQ1
@@ -3100,18 +3100,12 @@ http://timeshift.arpinet.am/236/index.m3u8
 #EXTINF:-1 tvg-name="Armenia Premium 6" tvg-logo="https://avatars.mds.yandex.net/i?id=b91704a77b2f46e29749ff37370d15bb5bb07e3a-10113106-images-thumbs&n=13" group-title="Армения", Armenia Premium 6
 #EXTGRP:Армения
 http://timeshift.arpinet.am/255/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="ATV Cineman" tvg-logo="https://avatars.mds.yandex.net/i?id=20556f25c9b1ceb58cfd3c7482aad9e99cb8f471-5248034-images-thumbs&n=13" group-title="Армения", ATV Cineman
-#EXTGRP:Армения
-http://185.57.68.33:80/255/index.m3u8
 #EXTINF:-1 tvg-name="Dar 21 AM" tvg-logo="http://epg.one/img/2061.png" group-title="Армения", Dar 21 AM
 #EXTGRP:Армения
 http://45.159.74.13/21TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Գեղամա TV" tvg-logo="https://mytv.do.am/logo/geghama.png" group-title="Армения", Գեղամա TV
 #EXTGRP:Армения
 http://45.11.139.43:8555/geghama/index.m3u8
-#EXTINF:-1 tvg-name="Lori TV ARM" tvg-logo="https://avatars.mds.yandex.net/i?id=e0f6200b4a3fb4a49ceec5a7897f83fa82ca12e3-10502494-images-thumbs&n=13" group-title="Армения", Lori TV ARM
-#EXTGRP:Армения
-http://45.11.139.43:8555/lori/index.m3u8
 #EXTINF:-1 tvg-name="Lurer" tvg-logo="http://epg.one/img/5930.png" group-title="Армения", Lurer
 #EXTGRP:Армения
 https://amtv.bozztv.com/amtv3/am3abr/tracks-v1a1/mono.m3u8
@@ -3130,9 +3124,6 @@ http://livestream.usatv.com/hls/m3u8/USARMENIA_NET1080.m3u8
 #EXTINF:-1 tvg-name="Velari TV" tvg-logo="https://mytv.do.am/icon/velary.png" group-title="Армения", Velari TV
 #EXTGRP:Армения
 http://timeshift.arpinet.am/233/mpegts
-#EXTINF:-1 tvg-name="Vostok TV Armenia" tvg-logo="http://epg.one/img/2353.png" group-title="Армения", Vostok TV Armenia
-#EXTGRP:Армения
-http://timeshift.arpinet.am/233/index.m3u8
 
 
 
