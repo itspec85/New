@@ -279,6 +279,9 @@ http://dmitry-tv.ddns.net/hls/smotrim/T2/CH_PLANETARTRHD720_SNG.m3u8
 #EXTINF:-1 tvg-id="sts" tvg-name="СТС" tvg-logo="http://epg.one/img/79.png" group-title="Россия", СТС
 #EXTGRP:Россия
 http://85.117.61.84/sts/index.m3u8
+#EXTINF:-1 tvg-id="sts" tvg-name="СТС HD" tvg-logo="http://epg.one/img/79.png" group-title="Россия", СТС HD
+#EXTGRP:Россия
+https://edge05p.mediavitrina.ru/hls-livef5/ctc/index.m3u8?token=v2.vCjd45aaBXBZ2hr-hY9bhpCmMab8JgHvUKL5MWoNGhk.VLFzxwJyWjmy55lTzCS2Wd1XpyodfoybosvsRdoJosc.1797430975.27a76b49358d51cea1e7f1c6faee0a60
 #EXTINF:-1 tvg-id="sts-int" tvg-name="СТС International" tvg-logo="http://epg.one/img/5652.png" group-title="Россия", СТС International
 #EXTGRP:Россия
 https://ucdn.beetv.kz/bpk-tv/000000428/tve/index.m3u8
