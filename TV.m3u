@@ -1191,7 +1191,7 @@ http://185.121.1.163:8083/Kinosemya/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000005450/tve/index.m3u8
 #EXTINF:-1 tvg-id="kinoseria" tvg-name="Киносерия" tvg-logo="http://epg.one/img/799.png" group-title="Кино", КИНОСЕРИЯ
 #EXTGRP:Кино
-https://cdn.rostelekom-cdn.sbs/live/bfzGd81JAxM_yMZh.m3u8
+https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
 #EXTINF:-1 tvg-id="kinoseria-int" tvg-name="Киносерия International" tvg-logo="http://epg.one/img/799.png" group-title="Кино", Киносерия International
 #EXTGRP:Кино
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
@@ -1216,6 +1216,9 @@ https://ucdn.beetv.kz/bpk-tv/000008488/tve/index.m3u8
 #EXTINF:-1 tvg-id="mosfilm" tvg-name="Мосфильм. Золотая коллекция" tvg-logo="http://epg.one/img/3357.png" group-title="Кино", Мосфильм. Золотая коллекция
 #EXTGRP:Кино
 http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 tvg-id="mosfilm-int" tvg-name="Мосфильм. Золотая коллекция Int" tvg-logo="http://epg.one/img/3357.png" group-title="Кино", Мосфильм. Золотая коллекция Int
+#EXTGRP:Кино
+https://ucdn.beetv.kz/bpk-tv/000006365/tve/index.m3u8
 #EXTINF:-1 tvg-id="muzhskoe-kino" tvg-name="Мужское кино" tvg-logo="http://epg.one/img/1584.png" group-title="Кино", МУЖСКОЕ КИНО
 #EXTGRP:Кино
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
@@ -1240,7 +1243,7 @@ https://ucdn.beetv.kz/bpk-tv/000004534/tve/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000008491/tve/index.m3u8
 #EXTINF:-1 tvg-id="retro-tv" tvg-name="Ретро ТВ" tvg-logo="http://epg.one/img/2402.png" group-title="Кино", Ретро ТВ
 #EXTGRP:Кино
-http://176.118.197.101/Retro/mono.m3u8
+https://cdn.rostelekom-cdn.sbs/live/asPZJDe42AtTh_lZ.m3u8
 #EXTINF:-1 tvg-id="rodnoe-kino" tvg-name="Родное кино" tvg-logo="http://epg.one/img/12.png" group-title="Кино", РОДНОЕ КИНО
 #EXTGRP:Кино
 http://176.113.48.221:8986/33
