@@ -158,7 +158,10 @@ https://ucdn.beetv.kz/bpk-tv/000001213/tve/index.m3u8
 
 #EXTINF:-1 tvg-id="domashny" tvg-name="Домашний" tvg-logo="http://epg.one/img/304.png" group-title="Россия", Домашний
 #EXTGRP:Россия
-http://31.131.141.195:8000/play/a001/index.m3u8
+http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+#EXTINF:-1 tvg-id="domashny" tvg-name="Домашний HD" tvg-logo="http://epg.one/img/304.png" group-title="Россия", Домашний HD
+#EXTGRP:Россия
+https://cdn.rostelekom-cdn.sbs/live/ed9WTFGc0EW90-uG.m3u8
 #EXTINF:-1 tvg-id="domashny-int" tvg-name="Домашний International" tvg-logo="https://iptvx.one/picons/domashny-int.png" group-title="Россия", Домашний International
 #EXTGRP:Россия
 https://ucdn.beetv.kz/bpk-tv/000002348/tve/index.m3u8
@@ -287,7 +290,7 @@ https://edge05p.mediavitrina.ru/hls-livef5/ctc/index.m3u8?token=v2.vCjd45aaBXBZ2
 https://ucdn.beetv.kz/bpk-tv/000000428/tve/index.m3u8
 #EXTINF:-1 tvg-id="sts-love" tvg-name="СТС Love" tvg-logo="http://epg.one/img/1322.png" group-title="Россия", СТС Love
 #EXTGRP:Россия
-http://tv.ttk.mx:9104
+http://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
 #EXTINF:-1 tvg-id="sts-love" tvg-name="СТС Love" tvg-logo="http://epg.one/img/1322.png" group-title="Россия", СТС Love HD
 #EXTGRP:Россия
 https://bl.rutube.ru/livestream/32dc45cf878497abe1c9695e228f039b/index.m3u8?s=raluVYOY1SoIpPrT1oVFtg&e=2087864588&scheme=https
@@ -309,6 +312,9 @@ https://ucdn.beetv.kz/bpk-tv/000004712/tve/index.m3u8
 #EXTINF:-1 tvg-id="tvcentr" tvg-name="ТВЦ" tvg-logo="http://epg.one/img/649.png" group-title="Россия", ТВЦ
 #EXTGRP:Россия
 http://31.131.141.195:8000/play/1100/index.m3u8
+#EXTINF:-1 tvg-id="tvcentr" tvg-name="ТВЦ HD" tvg-logo="http://epg.one/img/649.png" group-title="Россия", ТВЦ HD
+#EXTGRP:Россия
+https://cdn.rostelekom-cdn.sbs/live/RIWfwqNiqTNXtl26.m3u8
 #EXTINF:-1 tvg-id="tvci" tvg-name="ТВЦ International" tvg-logo="http://epg.one/img/5691.png" group-title="Россия", ТВЦ International
 #EXTGRP:Россия
 https://ucdn.beetv.kz/bpk-tv/000000112/tve/index.m3u8
@@ -338,7 +344,7 @@ http://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
 https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=KhkVE-jTrXLg-IMurO0eqg&e=2087864587&scheme=https
 #EXTINF:-1 tvg-id="yu" tvg-name="Ю" tvg-logo="http://epg.one/img/898.png" group-title="Россия", Ю
 #EXTGRP:Россия
-http://tv.ttk.mx:9072
+http://178.134.1.158:8081/U/index.m3u8
 #EXTINF:-1 tvg-id="yu" tvg-name="Ю" tvg-logo="http://epg.one/img/898.png" group-title="Россия", Ю HD
 #EXTGRP:Россия
 https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=7PFV3wq6oYYpWGA5Z3go2Q&e=2074209217&scheme=https
@@ -760,6 +766,9 @@ https://hls.tv.3angels.ru/stream/HQ.m3u8
 #EXTINF:-1 tvg-id="usadba" tvg-name="Усадьба" tvg-logo="http://epg.one/img/434.png" group-title="Познавательные", Усадьба
 #EXTGRP:Познавательные
 http://tv.ttk.mx:9037
+#EXTINF:-1 tvg-id="uspex" tvg-name="Успех" tvg-logo="http://epg.one/img/2455.png" group-title="Познавательные", Успех
+#EXTGRP:Познавательные
+https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
 #EXTINF:-1 tvg-id="xo4u-vsio-znat" tvg-name="Хочу всё знать" tvg-logo="https://epg.iptvx.one/picons/xo4u-vsio-znat.png" group-title="Познавательные", Хочу всё знать
 #EXTGRP:Познавательные
 http://stitch.teletarget.ru/vintera/hochuvseznat/index.m3u8
@@ -2023,7 +2032,7 @@ https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=OP
 http://185.46.16.239:8000/Match_Arena
 #EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец" tvg-logo="http://epg.one/img/2054.png" group-title="Спорт", Матч! Боец
 #EXTGRP:Спорт
-http://91.205.196.7:8000/play/a02s
+https://flussonic.mkpnet.ru/tv-133ecd12e3cf15b3/video.m3u8
 #EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец" tvg-logo="http://epg.one/img/2054.png" group-title="Спорт", Матч! Боец (резерв)
 #EXTGRP:Спорт
 http://tv.ttk.mx:9107
