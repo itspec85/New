@@ -735,10 +735,10 @@ https://bl.rutube.ru/livestream/68b2533a29f7de163842baf1b9dfc17e/index.m3u8?s=tn
 https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="tvoyo-tv-hd" tvg-name="Твоё ТВ HD" tvg-logo="http://epg.one/img/5441.png" group-title="Познавательные", Твоё ТВ HD
 #EXTGRP:Познавательные
-https://tvoetv.space/tvoetv/video.m3u8
+http://levshanov.tlkf.ru:8987/TVOYO_TV/index.m3u8
 #EXTINF:-1 tvg-id="tvoetv-humor" tvg-name="ТВОЕ ТВ - ЮМОР" tvg-logo="https://iptvx.one/picons/tvoetv-humor.png" group-title="Познавательные", ТВОЕ ТВ - ЮМОР
 #EXTGRP:Познавательные
-https://tvoetv.space/tvoetv_humor/video.m3u8
+http://levshanov.tlkf.ru:8987/TVOYO_TV_HUMOR/index.m3u8
 #EXTINF:-1 tvg-id="spas" tvg-name="Телеканал СПАС" tvg-logo="http://epg.one/img/2141.png" group-title="Познавательные", Телеканал СПАС
 #EXTGRP:Познавательные
 http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
