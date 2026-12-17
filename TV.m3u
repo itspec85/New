@@ -1388,9 +1388,15 @@ https://ucdn.beetv.kz/bpk-tv/000004466/tve/index.m3u8
 #EXTINF:-1 tvg-id="fox" tvg-name="FX" tvg-logo="http://epg.one/img/1031.png" group-title="Кино", FX
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000004472/tve/index.m3u8
+#EXTINF:-1 tvg-id="fox" tvg-name="FX" tvg-logo="http://epg.one/img/1031.png" group-title="Кино", FX HD
+#EXTGRP:Кино
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=cEy2jhlrG4Hj8GBrbRYYog&e=2097368604&scheme=https
 #EXTINF:-1 tvg-id="foxlife" tvg-name="FX Life" tvg-logo="http://epg.one/img/615.png" group-title="Кино", FX Life
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000004471/tve/index.m3u8
+#EXTINF:-1 tvg-id="foxlife" tvg-name="FX Life" tvg-logo="http://epg.one/img/615.png" group-title="Кино", FX Life HD
+#EXTGRP:Кино
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=pZV-eYBIADnxtxAPDzP73A&e=2097368605&scheme=https
 #EXTINF:-1 tvg-id="hollywood" tvg-name="Hollywood" tvg-logo="http://epg.one/img/608.png" group-title="Кино", Hollywood
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000000031/tve/index.m3u8
@@ -1511,6 +1517,9 @@ https://bl.rutube.ru/livestream/566a7c0d905a03713f73bbb1da10a727/index.m3u8?s=VL
 #EXTINF:-1 tvg-name="Рутюб. Дорамы" tvg-logo="https://avatars.mds.yandex.net/i?id=83126455c95d139f5f83cb2020c0976866341b69-5865917-images-thumbs&n=13" group-title="Кинозал", Рутюб. Дорамы
 #EXTGRP:Кинозал
 https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=NBfAGF19b_3k9ZoIH0_hYQ&e=2090758999&scheme=https
+#EXTINF:-1 tvg-name="Рутюб. Игрофильмы И Синематики" tvg-logo="https://avatars.mds.yandex.net/i?id=9d3244bae411a660eb202ffd2aa78b9a48fad1d0-5383195-images-thumbs&n=13" group-title="Кинозал", Рутюб. Игрофильмы И Синематики
+#EXTGRP:Кинозал
+https://bl.rutube.ru/livestream/2c56eabfbd7ea055524b0458ae5b7808/index.m3u8?s=hLdDQtpxbiEnuQx_WSC6EQ&e=2097368601&scheme=https
 #EXTINF:-1 tvg-name="Рутюб. Индийские фильмы и сериалы" tvg-logo="https://avatars.mds.yandex.net/i?id=9d3244bae411a660eb202ffd2aa78b9a48fad1d0-5383195-images-thumbs&n=13" group-title="Кинозал", Рутюб. Индийские фильмы и сериалы
 #EXTGRP:Кинозал
 https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=RI2wD5LgzalmaGOhziVUeA&e=2090759011&scheme=https
