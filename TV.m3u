@@ -982,6 +982,9 @@ https://ucdn.beetv.kz/bpk-tv/000000049/tve/index.m3u8
 #EXTINF:-1 tvg-name="Детское радио" tvg-logo="https://avatars.mds.yandex.net/i?id=5ed29da21cbad1c9a305315b393adb1ecc0576a8-8497134-images-thumbs&n=13" group-title="Детские", Детское радио
 #EXTGRP:Детские
 https://bl.rutube.ru/livestream/bf296006751f4344e359b3b5dc70be25/index.m3u8?s=zWRSxmTak2kenLRJRjRs0A&e=2096461410&scheme=https
+#EXTINF:-1 tvg-id="ginger-hd" tvg-name="Капитан Фантастика" tvg-logo="http://epg.one/img/2438.png" group-title="Детские", Капитан Фантастика
+#EXTGRP:Детские
+https://cdn.rostelekom-cdn.sbs/live/ilSplFYLJxJlresa.m3u8
 #EXTINF:-1 tvg-id="karusel" tvg-name="Карусель" tvg-logo="http://epg.one/img/740.png" group-title="Детские", Карусель
 #EXTGRP:Детские
 https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
