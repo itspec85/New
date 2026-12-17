@@ -2105,6 +2105,15 @@ https://cdn.rostelekom-cdn.sbs/live/WM7xb_-gSfWsMKGL.m3u8
 #EXTINF:-1 tvg-name="Окко.Эфир" tvg-logo="https://avatars.mds.yandex.net/i?id=9d20e5a2d0884c807637e89cae09c15c0e45f005-10235574-images-thumbs&n=13" group-title="Спорт", Окко Эфир HD
 #EXTGRP:Спорт
 https://cdn.rostelekom-cdn.sbs/live/RkH60GvcWLXsWPkI.m3u8
+#EXTINF:-1 tvg-id="start" tvg-name="Старт" tvg-logo="http://epg.one/img/2530.png" group-title="Спорт", Старт
+#EXTGRP:Спорт
+https://cdn.rostelekom-cdn.sbs/live/VDO-i1fBJGTheC--.m3u8
+#EXTINF:-1 tvg-id="start-basket" tvg-name="Старт Баскет" tvg-logo="https://abc.doas.top/picons/start-basket.png" group-title="Спорт", Старт Баскет
+#EXTGRP:Спорт
+https://cdn.rostelekom-cdn.sbs/live/Wu65VMka1FKxK06F.m3u8
+#EXTINF:-1 tvg-id="start-triumf" tvg-name="Старт Триумф" tvg-logo="http://epg.one/img/9112.png" group-title="Спорт", Старт Триумф HD
+#EXTGRP:Спорт
+https://cdn.rostelekom-cdn.sbs/live/_aRWphJMMw170-gu.m3u8
 #EXTINF:-1 tvg-id="sportivny" tvg-name="ТВ Спорт" tvg-logo="http://epg.one/img/4678.png" group-title="Спорт", ТВ Спорт HD
 #EXTGRP:Спорт
 http://live-3.otcnet.ru/sportivny/index.m3u8
