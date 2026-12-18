@@ -985,9 +985,6 @@ https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=XM
 #EXTINF:-1 tvg-id="liova" tvg-name="Лёва HD" tvg-logo="http://epg.one/img/7990.png" group-title="Детские", Лёва HD
 #EXTGRP:Детские
 https://ucdn.beetv.kz/bpk-tv/000008003/tve/index.m3u8
-#EXTINF:-1 tvg-id="mama" tvg-name="Мама" tvg-logo="http://epg.one/img/618.png" group-title="Детские", Мама
-#EXTGRP:Детские
-http://tv.ttk.mx:9055
 #EXTINF:-1 tvg-id="mult" tvg-name="Мульт" tvg-logo="http://epg.one/img/1332.png" group-title="Детские", Мульт
 #EXTGRP:Детские
 http://85.117.61.84/mult/index.m3u8
@@ -1039,9 +1036,6 @@ https://ucdn.beetv.kz/bpk-tv/000009436/tve/index.m3u8
 #EXTINF:-1 tvg-name="Чип и Дейл" tvg-logo="https://i.postimg.cc/BvqS8HVV/1.png" group-title="Детские", Чип и Дейл
 #EXTGRP:Детские
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
-#EXTINF:-1 tvg-id="ani" tvg-name="Ani" tvg-logo="http://epg.one/img/2011.png" group-title="Детские", Ani
-#EXTGRP:Детские
-http://185.46.16.239:8000/Ani
 #EXTINF:-1 tvg-name="Anime" tvg-logo="https://avatars.mds.yandex.net/i?id=5590b2da72f1b453c216b0fa08bda48e6e407993-5235076-images-thumbs&n=13" group-title="Детские", Anime
 #EXTGRP:Детские
 https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=H9EGYRWJNprAB7Eu22lUaA&e=2090759003&scheme=https
@@ -2049,7 +2043,6 @@ http://91.205.196.7:8000/play/a030
 #EXTINF:-1 tvg-id="match-football2" tvg-name="Матч! Футбол 2 HD" tvg-logo="http://epg.one/img/1042.png" group-title="Спорт", Матч! Футбол 2 HD
 #EXTGRP:Спорт
 https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
-http://tv.ttk.mx:9111
 #EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3" tvg-logo="http://epg.one/img/2005.png" group-title="Спорт", Матч! Футбол 3
 #EXTGRP:Спорт
 http://185.57.68.33/110/index.m3u8
