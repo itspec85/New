@@ -2264,7 +2264,7 @@ https://ucdn.beetv.kz/bpk-tv/000000204/tve/index.m3u8
 https://bl.rutube.ru/livestream/e7e04192431a24a750fd8704fa221461/index.m3u8?s=UNKY57D7nuTncgKIq5S9Ew&e=2093437432&scheme=https
 #EXTINF:-1 tvg-id="o2tv" tvg-name="О2 ТВ" tvg-logo="http://epg.one/img/2412.png" group-title="Музыка", О2 ТВ
 #EXTGRP:Музыка
-http://tv.ttk.mx:9059
+https://flussonic.mkpnet.ru/tv-0294ab1062723c48/video.m3u8
 #EXTINF:-1 tvg-name="Первый музыкальный BY" tvg-logo="http://epg.one/img/5365.png" group-title="Музыка", Первый музыкальный BY
 #EXTGRP:Музыка
 http://hz1.teleport.cc/HLS/HD.m3u8
