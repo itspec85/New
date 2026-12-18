@@ -568,6 +568,9 @@ https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3
 #EXTINF:-1 tvg-id="kriminalnoe-hd" tvg-name="Криминальное" tvg-logo="http://epg.one/img/7844.png" group-title="Познавательные", Криминальное HD
 #EXTGRP:Познавательные
 https://cdn.rostelekom-cdn.sbs/live/gI1vV_BlyDNHvLpO.m3u8
+#EXTINF:-1 tvg-id="kto-est-kto" tvg-name="Кто есть кто" tvg-logo="http://epg.one/img/2456.png" group-title="Познавательные", Кто есть кто
+#EXTGRP:Познавательные
+https://cdn.rostelekom-cdn.sbs/live/wiHBNats6iy1Hsdh.m3u8
 #EXTINF:-1 tvg-id="mir-uvlecheniy" tvg-name="Кто куда" tvg-logo="http://epg.one/img/2467.png" group-title="Познавательные", Кто куда
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001377/tve/index.m3u8
