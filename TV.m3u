@@ -462,7 +462,7 @@ https://hls.goodgame.ru/hls/206355.m3u8
 http://178.134.1.158:8081/t24/index.m3u8
 #EXTINF:-1 tvg-id="365-dnej" tvg-name="365 дней ТВ" tvg-logo="http://epg.one/img/2423.png" group-title="Познавательные", 365 дней ТВ
 #EXTGRP:Познавательные
-http://185.46.16.239:8000/Paramount_Comedy
+http://176.113.48.221:8986/135
 #EXTINF:-1 tvg-id="avto24" tvg-name="Авто 24" tvg-logo="http://epg.one/img/2008.png" group-title="Познавательные", Авто 24
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000000815/tve/index.m3u8
@@ -507,7 +507,7 @@ http://45.11.139.43:8555/vremya/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000003174/tve/index.m3u8
 #EXTINF:-1 tvg-id="dikiy" tvg-name="Дикий" tvg-logo="http://epg.one/img/2283.png" group-title="Познавательные", Дикий
 #EXTGRP:Познавательные
-https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8
+http://176.113.48.221:8986/80
 #EXTINF:-1 tvg-id="dozhd" tvg-name="Дождь" tvg-logo="http://epg.one/img/2399.png" group-title="Познавательные", Дождь
 #EXTGRP:Познавательные
 http://portal.ott.pink/C5UK_DozhdSD/mpegts?token=9ED1CC22511FE66191AD465072EEE8DF
@@ -531,7 +531,7 @@ https://ucdn.beetv.kz/bpk-tv/000000588/tve/index.m3u8
 https://ucdn.beetv.kz/bpk-tv/000008065/tve/index.m3u8
 #EXTINF:-1 tvg-id="zhivaya-planeta" tvg-name="Живая планета" tvg-logo="http://epg.one/img/2432.png" group-title="Познавательные", Живая планета
 #EXTGRP:Познавательные
-http://185.46.16.239:8000/Zhivaya_Planeta
+https://cdn.rostelekom-cdn.sbs/live/AUROCpTCTMOh-DeR.m3u8
 #EXTINF:-1 tvg-id="zhivi-aktivno" tvg-name="Живи активно" tvg-logo="https://epg.iptvx.one/picons/zhivi-aktivno.png" group-title="Познавательные", Живи активно
 #EXTGRP:Познавательные
 http://176.113.48.221:8986/55
