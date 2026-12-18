@@ -2004,12 +2004,6 @@ https://live.antenna-tv.com/kadr-hity/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="belarus5" tvg-name="Беларусь 5 HD" tvg-logo="http://epg.one/img/2541.png" group-title="Спорт", Беларусь 5 HD
-#EXTGRP:Спорт
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="box-tv" tvg-name="Бокс ТВ" tvg-logo="http://epg.one/img/2285.png" group-title="Спорт", Бокс ТВ
-#EXTGRP:Спорт
-http://185.46.16.239:8000/Eurosport_1
 #EXTINF:-1 tvg-id="voleybol" tvg-name="Волейбол" tvg-logo="https://epg.iptvx.one/picons/voleybol.png" group-title="Спорт", Волейбол HD
 #EXTGRP:Спорт
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=4rfg4hzvwhuOkxvKpOgKTA&e=2074209265&scheme=https
@@ -2025,9 +2019,6 @@ https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
 #EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец" tvg-logo="http://epg.one/img/2054.png" group-title="Спорт", Матч! Боец
 #EXTGRP:Спорт
 https://flussonic.mkpnet.ru/tv-133ecd12e3cf15b3/video.m3u8
-#EXTINF:-1 tvg-id="match-boets" tvg-name="Матч! Боец" tvg-logo="http://epg.one/img/2054.png" group-title="Спорт", Матч! Боец (резерв)
-#EXTGRP:Спорт
-http://tv.ttk.mx:9107
 #EXTINF:-1 tvg-id="match-igra" tvg-name="Матч! Игра" tvg-logo="http://epg.one/img/2050.png" group-title="Спорт", Матч! Игра
 #EXTGRP:Спорт
 https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
@@ -2051,12 +2042,13 @@ https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
 http://91.205.196.7:8000/play/a02z
 #EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1 HD" tvg-logo="http://epg.one/img/2044.png" group-title="Спорт", Матч! Футбол 1 HD
 #EXTGRP:Спорт
-http://tv.ttk.mx:9114
+https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
 #EXTINF:-1 tvg-id="match-football2" tvg-name="Матч! Футбол 2" tvg-logo="http://epg.one/img/1042.png" group-title="Спорт", Матч! Футбол 2
 #EXTGRP:Спорт
 http://91.205.196.7:8000/play/a030
 #EXTINF:-1 tvg-id="match-football2" tvg-name="Матч! Футбол 2 HD" tvg-logo="http://epg.one/img/1042.png" group-title="Спорт", Матч! Футбол 2 HD
 #EXTGRP:Спорт
+https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
 http://tv.ttk.mx:9111
 #EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3" tvg-logo="http://epg.one/img/2005.png" group-title="Спорт", Матч! Футбол 3
 #EXTGRP:Спорт
@@ -2094,9 +2086,9 @@ http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 tvg-id="ufc" tvg-name="Удар" tvg-logo="http://epg.one/img/2480.png" group-title="Спорт", Удар
 #EXTGRP:Спорт
 https://ucdn.beetv.kz/bpk-tv/000007802/tve/index.m3u8
-#EXTINF:-1 tvg-id="football-ru" tvg-name="Футбол" tvg-logo="http://epg.one/img/2782.png" group-title="Спорт", Футбол
+#EXTINF:-1 tvg-id="football-tj" tvg-name="Футбол [TJ]" tvg-logo="https://abc.doas.top/picons/football-tj.png" group-title="Спорт", Футбол TJ
 #EXTGRP:Спорт
-http://tv.ttk.mx:9065
+http://185.121.1.163:8083/FootballHD/index.m3u8
 #EXTINF:-1 tvg-name="1TV Sport GE" tvg-logo="https://avatars.mds.yandex.net/i?id=49ca460f5223191d3603351e5e7de169453b298c-12714922-images-thumbs&n=13" group-title="Спорт", 1TV Sport GE
 #EXTGRP:Спорт
 https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.ts.m3u8
