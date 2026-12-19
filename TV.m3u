@@ -3135,45 +3135,6 @@ http://timeshift.arpinet.am/233/mpegts
 
 
 
-#EXTINF:-1 tvg-id="belarus1" tvg-name="Беларусь 1 HD" tvg-logo="http://epg.one/img/2538.png" group-title="Беларусь", Беларусь 1 HD
-#EXTGRP:Беларусь
-https://edge53.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1/chunklist_w749522209_b5160000_sleng.m3u8
-#EXTINF:-1 tvg-id="belarus2" tvg-name="Беларусь 2 HD" tvg-logo="http://epg.one/img/2539.png" group-title="Беларусь", Беларусь 2 HD
-#EXTGRP:Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus2.smil/chunklist_w684715497_b1460000_sleng.m3u8
-#EXTINF:-1 tvg-id="belarus3" tvg-name="Беларусь 3 HD" tvg-logo="http://epg.one/img/2540.png" group-title="Беларусь", Беларусь 3 HD
-#EXTGRP:Беларусь
-https://edge56.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3/chunklist_w1793694951_b5160000_sleng.m3u8
-#EXTINF:-1 tvg-id="belarus4-gomel" tvg-name="Беларусь 4 Гомель" tvg-logo="https://epg.iptvx.one/picons/belarus4-gomel.png" group-title="Беларусь", Беларусь 4 Гомель
-#EXTGRP:Беларусь
-http://46.56.85.151:8080/0.m3u8
-#EXTINF:-1 tvg-id="belarus24" tvg-name="Беларусь 24" tvg-logo="http://epg.one/img/2170.png" group-title="Беларусь", Беларусь 24
-#EXTGRP:Беларусь
-https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w_b1460000_sleng.m3u8
-#EXTINF:-1 tvg-id="ntv-belarus" tvg-name="НТВ-Беларусь" tvg-logo="http://epg.one/img/6773.png" group-title="Беларусь", НТВ Беларусь
-#EXTGRP:Беларусь
-http://194.158.222.36:6107
-#EXTINF:-1 tvg-id="ont-by" tvg-name="ОНТ" tvg-logo="http://epg.one/img/2545.png" group-title="Беларусь", ОНТ BY
-#EXTGRP:Беларусь
-http://194.158.222.36:6102
-#EXTINF:-1 tvg-id="pervy-info-by" tvg-name="Первый информационный" tvg-logo="https://epg.iptvx.one/picons/pervy-info-by.png" group-title="Беларусь", Первый информационный
-#EXTGRP:Беларусь
-https://edge52.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_w499524774_b5160000_sleng.m3u8
-#EXTINF:-1 tvg-id="pinsk-tv" tvg-name="Пинск ТВ" tvg-logo="https://epg.iptvx.one/picons/pinsk-tv.png" group-title="Беларусь", Пинск ТВ
-#EXTGRP:Беларусь
-http://87.252.229.200:8083/pinsk
-#EXTINF:-1 tvg-id="rtr-belarus" tvg-name="РТР-Беларусь" tvg-logo="https://epg.iptvx.one/picons/rtr-belarus.png" group-title="Беларусь", РТР Беларусь
-#EXTGRP:Беларусь
-http://194.158.222.36:6106
-#EXTINF:-1 tvg-id="tro" tvg-name="Союзный" tvg-logo="https://epg.iptvx.one/picons/belros.png" group-title="Беларусь", Союзный
-#EXTGRP:Беларусь
-https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=11pFV-MBM-_qhZwVMn2pBg&e=2095122216&scheme=https
-#EXTINF:-1 tvg-id="stv-by" tvg-name="СТВ" tvg-logo="http://epg.one/img/2543.png" group-title="Беларусь", СТВ
-#EXTGRP:Беларусь
-http://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
-
-
-
 #EXTINF:-1 tvg-name="BENGÜTÜRK" tvg-logo="https://i.ibb.co/0MHPk8y/benguturk.png" group-title="Турция", BENGÜTÜRK
 #EXTGRP:Турция
 https://ensonhaber-live.ercdn.net/benguturk/benguturk_720p.m3u8
