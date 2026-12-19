@@ -2289,12 +2289,18 @@ https://bl.rutube.ru/livestream/8e9da41366fcb497aaeade579f0d715f/index.m3u8?s=1K
 #EXTINF:-1 tvg-name="Atomic Academy TV" tvg-logo="https://avatars.mds.yandex.net/i?id=aaf23cc486a8e86b82b15c55d27606091c217541-4897019-images-thumbs&n=13" group-title="Музыка", Atomic Academy TV
 #EXTGRP:Музыка
 https://atomic.streamnet.ro/academia.m3u8
-#EXTINF:-1 tvg-id="bridge-tv" tvg-name="Bridge TV" tvg-logo="http://epg.one/img/151.png" group-title="Музыка", Bridge TV
+#EXTINF:-1 tvg-id="bridge-tv-ruxit" tvg-name="Bridge TV Русский хит" tvg-logo="http://epg.one/img/591.png" group-title="Музыка", Bridge Русский хит
 #EXTGRP:Музыка
-http://178.134.1.158:8081/BRIDGE/index.m3u8
+https://cdn.rostelekom-cdn.sbs/live/zlln7vfar9f7OvPZ.m3u8
 #EXTINF:-1 tvg-id="bridge-tv-dance" tvg-name="Bridge TV Hits" tvg-logo="http://epg.one/img/2024.png" group-title="Музыка", Bridge Hits
 #EXTGRP:Музыка
 http://109.248.236.51/bridge_hits/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="bridge-tv-rock" tvg-name="Bridge TV Rock" tvg-logo="http://epg.one/img/6188.png" group-title="Музыка", Bridge Rock
+#EXTGRP:Музыка
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 tvg-id="bridge-tv" tvg-name="Bridge TV" tvg-logo="http://epg.one/img/151.png" group-title="Музыка", Bridge TV
+#EXTGRP:Музыка
+http://178.134.1.158:8081/BRIDGE/index.m3u8
 #EXTINF:-1 tvg-id="clubbing-tv" tvg-name="Clubbing TV" tvg-logo="http://epg.one/img/2628.png" group-title="Музыка", Clubbing TV
 #EXTGRP:Музыка
 http://46.151.151.250:9201
