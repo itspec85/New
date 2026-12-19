@@ -1236,11 +1236,10 @@ https://cdn.rostelekom-cdn.sbs/live/LnVe5-a1HqeMAayc.m3u8
 http://85.117.61.97:8000/play/a019/index.m3u8
 #EXTINF:-1 tvg-id="ntv-serial" tvg-name="НТВ Сериал" tvg-logo="http://epg.one/img/1754.png" group-title="Кино", НТВ Сериал
 #EXTGRP:Кино
-#EXTVLCOPT:http-user-agent=ExoPlayer2/2.37
-http://cdn.ntv.ru/th_serial/mono.m3u8
+https://cdn.rostelekom-cdn.sbs/live/m4gJm_JNDxBwHYwW.m3u8
 #EXTINF:-1 tvg-id="ntv-xit" tvg-name="НТВ Хит" tvg-logo="http://epg.one/img/2041.png" group-title="Кино", НТВ Хит HD
 #EXTGRP:Кино
-http://176.113.48.221:8986/54
+https://cdn.rostelekom-cdn.sbs/live/VM4RRFgSw1UJgWNA.m3u8
 #EXTINF:-1 tvg-id="ostrosiuzhetnoe-hd" tvg-name="Остросюжетное HD" tvg-logo="http://epg.one/img/1588.png" group-title="Кино", Остросюжетное HD
 #EXTGRP:Кино
 https://cdn.rostelekom-cdn.sbs/live/Uqs0VMNbBF9Lustw.m3u8
