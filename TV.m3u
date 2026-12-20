@@ -57,6 +57,9 @@ https://stream.qazcdn.net/ex6r514/jjtv/tracks-v3a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="irbis" tvg-name="Ирбис" tvg-logo="https://iptvx.one/picons/irbis.png" group-title="Казахстан", Ирбис
 #EXTGRP:Казахстан
 https://ucdn.beetv.kz/bpk-tv/000001513/tve/index.m3u8
+#EXTINF:-1 tvg-id="qadam-kz" tvg-name="QADAM [KZ]" tvg-logo="http://epg.one/img/9165.png" group-title="Казахстан", QADAM TV
+#EXTGRP:Казахстан
+https://ucdn.beetv.kz/bpk-tv/000007309/tve/index.m3u8
 #EXTINF:-1 tvg-id="kazakhstan" tvg-name="Казахстан" tvg-logo="http://epg.one/img/2569.png" group-title="Казахстан", Казахстан KZ
 #EXTGRP:Казахстан
 https://ucdn.beetv.kz/bpk-tv/000004208/tve/index.m3u8
