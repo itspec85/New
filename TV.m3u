@@ -1114,6 +1114,9 @@ https://ucdn.beetv.kz/bpk-tv/000004365/tve/index.m3u8
 #EXTINF:-1 tvg-name="NikNik-TV" tvg-logo="https://avatars.mds.yandex.net/i?id=a1abdf3a59c91c7bbfc145e5a583e5183fd1e7df-4080720-images-thumbs&n=13" group-title="Детские", NikNik-TV
 #EXTGRP:Детские
 https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
+#EXTINF:-1 tvg-id="salemalem-kz" tvg-name="Sälem, älem! [KZ]" tvg-logo="https://abc.doas.top/picons/salemalem-kz.png" group-title="Детские", Salem, alem!
+#EXTGRP:Детские
+https://ucdn.beetv.kz/bpk-tv/000008864/tve/index.m3u8
 #EXTINF:-1 tvg-id="sumiko" tvg-name="Sumiko" tvg-logo="http://epg.one/img/9181.png" group-title="Детские", Sumiko HD
 #EXTGRP:Детские
 https://ucdn.beetv.kz/bpk-tv/000008667/tve/index.m3u8
