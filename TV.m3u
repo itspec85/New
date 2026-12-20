@@ -3130,6 +3130,15 @@ http://timeshift.arpinet.am/233/mpegts
 
 
 
+#EXTINF:-1 tvg-name="Manas" tvg-logo="https://avatars.mds.yandex.net/i?id=c5d8f3a773130048c716ecc8c59fd130172a3a11-5499519-images-thumbs&n=13" group-title="Киргизия", Manas
+#EXTGRP:Киргизия
+http://212.42.111.152:8080/hls/manas.m3u8
+#EXTINF:-1 tvg-id="osh-tv-kg" tvg-name="Ош ТВ [KG]" tvg-logo="https://avatars.mds.yandex.net/i?id=e7aa2a9b08ecfa5094bf3779760813658b0869fc-10498726-images-thumbs&n=13" group-title="Киргизия", Ош ТВ KG
+#EXTGRP:Киргизия
+http://212.42.117.34:8080/hls/OshTV.m3u8
+
+
+
 #EXTINF:-1 tvg-name="BENGÜTÜRK" tvg-logo="https://i.ibb.co/0MHPk8y/benguturk.png" group-title="Турция", BENGÜTÜRK
 #EXTGRP:Турция
 https://ensonhaber-live.ercdn.net/benguturk/benguturk_720p.m3u8
