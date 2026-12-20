@@ -456,7 +456,7 @@ http://vod.tuva.ru/tnt/index.m3u8
 https://hls.goodgame.ru/hls/206355.m3u8
 #EXTINF:-1 tvg-id="texno-24" tvg-name="24 Техно" tvg-logo="http://epg.one/img/2762.png" group-title="Познавательные", 24 Техно
 #EXTGRP:Познавательные
-http://178.134.1.158:8081/t24/index.m3u8
+https://ucdn.beetv.kz/bpk-tv/000000008/tve/index.m3u8
 #EXTINF:-1 tvg-id="365-dnej" tvg-name="365 дней ТВ" tvg-logo="http://epg.one/img/2423.png" group-title="Познавательные", 365 дней ТВ
 #EXTGRP:Познавательные
 http://176.113.48.221:8986/135
