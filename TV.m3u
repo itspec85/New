@@ -793,6 +793,9 @@ https://ucdn.beetv.kz/bpk-tv/000008052/tve/index.m3u8
 #EXTINF:-1 tvg-id="bloomberg" tvg-name="Bloomberg TV USA" tvg-logo="https://avatars.mds.yandex.net/i?id=9bdd7c5b9b6a9fa55348eada7a515346ada82991-12371687-images-thumbs&n=13" group-title="Познавательные", Bloomberg TV USA
 #EXTGRP:Познавательные
 https://www.bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+#EXTINF:-1 tvg-name="CBC News Network" tvg-logo="http://epg.one/img/3585.png" group-title="Познавательные", CBC News Network HD CA
+#EXTGRP:Познавательные
+https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-id="cgtn" tvg-name="CGTN-Русский" tvg-logo="http://epg.one/img/2268.png" group-title="Познавательные", CGTN русский
 #EXTGRP:Познавательные
 http://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
@@ -3214,9 +3217,12 @@ https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 #EXTINF:-1 tvg-name="Teve 2 HD" tvg-logo="http://epg.one/img/2607.png" group-title="Турция", Teve 2 HD TR
 #EXTGRP:Турция
 https://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8
-#EXTINF:-1 tvg-id="trt-1-hd" tvg-name="TRT 1 HD" tvg-logo="http://epg.one/img/2598.png" group-title="Турция", TRT 1 HD TR
+#EXTINF:-1 tvg-id="trt-1-hd" tvg-name="TRT 1 [TR]" tvg-logo="http://epg.one/img/2598.png" group-title="Турция", TRT 1 HD TR
 #EXTGRP:Турция
 http://tv-trt1.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="trt-2-hd" tvg-name="TRT 2 [TR]" tvg-logo="http://epg.one/img/2598.png" group-title="Турция", TRT 2 HD TR
+#EXTGRP:Турция
+https://tv-trt2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="trt-avaz" tvg-name="TRT Avaz [TR]" tvg-logo="http://epg.one/img/3858.png" group-title="Турция", TRT Avaz TR
 #EXTGRP:Турция
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
