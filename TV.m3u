@@ -3151,12 +3151,30 @@ http://timeshift.arpinet.am/233/mpegts
 
 
 
-#EXTINF:-1 tvg-name="Manas" tvg-logo="https://avatars.mds.yandex.net/i?id=c5d8f3a773130048c716ecc8c59fd130172a3a11-5499519-images-thumbs&n=13" group-title="Киргизия", Manas
+#EXTINF:-1 tvg-name="7 Канал KG" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115193/wnzqqraawj1oebrqgpdp.png" group-title="Киргизия", 7 Канал KG
+#EXTGRP:Киргизия
+https://kgtv.online/live/7_kanal/0.m3u8
+#EXTINF:-1 tvg-id="lubimy-kg" tvg-name="Любимый [KG]" tvg-logo="https://abc.doas.top/picons/lubimy-kg.png" group-title="Киргизия", Любимый KG
+#EXTGRP:Киргизия
+https://kgtv.online/live/lyubimyy/playlist.m3u8
+#EXTINF:-1 tvg-name="Manas" tvg-logo="https://avatars.mds.yandex.net/i?id=c5d8f3a773130048c716ecc8c59fd130172a3a11-5499519-images-thumbs&n=13" group-title="Киргизия", Manas TV
 #EXTGRP:Киргизия
 http://212.42.111.152:8080/hls/manas.m3u8
 #EXTINF:-1 tvg-id="osh-tv-kg" tvg-name="Ош ТВ [KG]" tvg-logo="https://avatars.mds.yandex.net/i?id=e7aa2a9b08ecfa5094bf3779760813658b0869fc-10498726-images-thumbs&n=13" group-title="Киргизия", Ош ТВ KG
 #EXTGRP:Киргизия
 http://212.42.117.34:8080/hls/OshTV.m3u8
+#EXTINF:-1 tvg-id="regiontv-kg" tvg-name="Регион ТВ [KG]" tvg-logo="https://abc.doas.top/picons/regiontv-kg.png" group-title="Киргизия", Регион ТВ KG
+#EXTGRP:Киргизия
+https://kgtv.online/live/regiontv/4.m3u8
+#EXTINF:-1 tvg-id="cinemax-kg" tvg-name="Cinemax [KG]" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1783090383/ta9knwgz0vaci5npru8z.png" group-title="Киргизия", Cinemax KG
+#EXTGRP:Киргизия
+https://kgtv.online/live/68hyrm08nq/playlist.m3u8
+#EXTINF:-1 tvg-id="tv15-kg" tvg-name="TV 15 [KG]" tvg-logo="https://abc.doas.top/picons/tv15-kg.png" group-title="Киргизия", TV 15 KG
+#EXTGRP:Киргизия
+https://kgtv.online/live/tv_15/0.m3u8
+#EXTINF:-1 tvg-name="ЮТС" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270058/zxnmyoruldbitdzo3kip.jpg" group-title="Киргизия", ЮТС
+#EXTGRP:Киргизия
+https://kgtv.online/live/yutc/index.m3u8
 
 
 
