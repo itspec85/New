@@ -2158,6 +2158,9 @@ https://ucdn.beetv.kz/bpk-tv/000002649/tve/index.m3u8
 #EXTINF:-1 tvg-id="setanta1-kz" tvg-name="Setanta Sports 1 HD KZ" tvg-logo="http://epg.one/img/7238.png" group-title="Спорт", Setanta Sports 1 HD KZ
 #EXTGRP:Спорт
 https://ucdn.beetv.kz/bpk-tv/000004498/tve/index.m3u8
+#EXTINF:-1 tvg-id="setanta1-ge" tvg-name="Setanta Sports 1 Georgia" tvg-logo="http://epg.one/img/6806.png" group-title="Спорт", Setanta Sports 1 GE
+#EXTGRP:Спорт
+http://85.117.61.97:8000/play/a038/index.m3u8
 #EXTINF:-1 tvg-id="setanta2-kz" tvg-name="Setanta Sports 2 HD KZ" tvg-logo="http://epg.one/img/2363.png" group-title="Спорт", Setanta Sports 2 HD KZ
 #EXTGRP:Спорт
 https://ucdn.beetv.kz/bpk-tv/000004499/tve/index.m3u8
