@@ -3283,6 +3283,9 @@ https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3
 #EXTINF:-1 tvg-name="ITV Music" tvg-logo="https://i.postimg.cc/MTbNhVZc/i-TV-Music-Logo.png" group-title="Узбекистан", ITV Music
 #EXTGRP:Узбекистан
 https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8
+#EXTINF:-1 tvg-name="My5 International" tvg-logo="https://m3u.usite.pro/tv/my5i.png" group-title="Узбекистан", My5 International
+#EXTGRP:Узбекистан
+https://st.my5.media/hls/fullhd/tracks-v1a1/mono.m3u8
 
 
 
