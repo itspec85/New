@@ -3250,6 +3250,24 @@ https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8
 
 
 
+#EXTINF:-1 tvg-name="BIZ Cinema" tvg-logo="https://avatars.mds.yandex.net/i?id=24cb8c9805b7a0d5462c1a20c11e5e9afb553c9d-3738942-images-thumbs&n=13" group-title="Узбекистан", BIZ Cinema
+#EXTGRP:Узбекистан
+https://st1.biztv.media/biztv_cinema_1080/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="BIZ Music" tvg-logo="https://avatars.mds.yandex.net/i?id=0bdefb7caaadc09b31e178df96765aaee86f6766-5333776-images-thumbs&n=13" group-title="Узбекистан", BIZ Music
+#EXTGRP:Узбекистан
+https://st1.biztv.media/biztv_music_1080/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="BIZ TV" tvg-logo="https://avatars.mds.yandex.net/i?id=055329385edcee7e6845179b56d09c0d14a4017f-4628144-images-thumbs&n=13" group-title="Узбекистан", BIZ TV
+#EXTGRP:Узбекистан
+https://st1.biztv.media/biztv_1080/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="ITV Cinema" tvg-logo="https://i.postimg.cc/J4wRwcQn/i-TV-Cinema-Logo.png" group-title="Узбекистан", ITV Cinema
+#EXTGRP:Узбекистан
+https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3u8
+#EXTINF:-1 tvg-name="ITV Music" tvg-logo="https://i.postimg.cc/MTbNhVZc/i-TV-Music-Logo.png" group-title="Узбекистан", ITV Music
+#EXTGRP:Узбекистан
+https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8
+
+
+
 #EXTINF:-1 tvg-id="1plus1-int" tvg-name="1+1 International" tvg-logo="http://epg.one/img/8897.png" group-title="Украина", 1+1 International UA
 #EXTGRP:Украина
 https://dash2.antik.sk/live/test_one_plus_one_int_tizen/playlist.m3u8
