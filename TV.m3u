@@ -652,6 +652,9 @@ http://91.205.196.7:8000/play/a028
 #EXTINF:-1 tvg-id="oxotnik-i-rybolov-int" tvg-name="Охотник и Рыболов International" tvg-logo="https://epg.iptvx.one/picons/oxotnik-i-rybolov-int.png" group-title="Познавательные", Охотник и Рыболов International
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=k3XzMAcprnWLf7qzlawecA&e=2074209218&scheme=https
+#EXTINF:-1 tvg-name="Первый библиотечный" tvg-logo="https://avatars.mds.yandex.net/i?id=5d6a3e88d04e00ce8116160a989becc976ecf5fc-13619621-images-thumbs&n=13" group-title="Познавательные", Первый библиотечный
+#EXTGRP:Познавательные
+https://bl.rutube.ru/livestream/0ec51e679d76f100fc9143dca1e8a197/index.m3u8?s=whV_Oj741sJqAWkM24tU9Q&e=2097886293&scheme=https
 #EXTINF:-1 tvg-name="Первый медицинский канал" tvg-logo="https://avatars.mds.yandex.net/i?id=9494f3a37664c7da5f8f894e7169af2497116e6e-10767708-images-thumbs&n=13" group-title="Познавательные", Первый медицинский канал
 #EXTGRP:Познавательные
 https://rq3qltxnbx1.a.trbcdn.net/livemaster/8hwxnq4s0v_efir0_tcode1080p/playlist.m3u8
@@ -2179,6 +2182,9 @@ http://85.117.61.84/setanta3/index.m3u8
 #EXTINF:-1 tvg-id="sky-sports-apl" tvg-name="Sky Sports Premier League [UK]" tvg-logo="http://epg.one/img/4569.png" group-title="Спорт", Sky Sports Premiere League UK
 #EXTGRP:Спорт
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=oObmp1dO48FmEKhyszr1rQ&e=2074209265&scheme=https
+#EXTINF:-1 tvg-id="sky-sports-racing" tvg-name="Sky Sports Racing [UK]" tvg-logo="http://epg.one/img/4575.png" group-title="Спорт", Sky Sports Racing UK
+#EXTGRP:Спорт
+https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=pL6CJI7-3AnTuaT3pYeqYg&e=2097886398&scheme=https
 #EXTINF:-1 tvg-id="sky-sports-tennis" tvg-name="Sky Sports Tennis [UK]" tvg-logo="http://epg.one/img/9400.png" group-title="Спорт", Sky Sports Tennis HD UK
 #EXTGRP:Спорт
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=Yz-1aGV40bGEy8WEbP7DMw&e=2067730155&scheme=https
@@ -2383,6 +2389,9 @@ https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Qmusic" tvg-logo="https://avatars.mds.yandex.net/i?id=8f872ec51e438afb20c0f6a0c85ee2a65c549211-12980749-images-thumbs&n=13" group-title="Музыка", Qmusic
 #EXTGRP:Музыка
 http://timeshift.arpinet.am/233/index.m3u8
+#EXTINF:-1 tvg-name="Record Супердискотека 90х" tvg-logo="https://avatars.mds.yandex.net/i?id=a075f85b890ef4a557978c9c5e17e4c9dc766845-4843912-images-thumbs&n=13" group-title="Музыка", Record Супердискотека 90х
+#EXTGRP:Музыка
+https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=SYXv0e4eFjlt0zU-fQ8A6w&e=2097886384&scheme=https
 #EXTINF:-1 tvg-id="retro-music-cz" tvg-name="Retro Music TV" tvg-logo="http://epg.one/img/5380.png" group-title="Музыка", RETRO TV
 #EXTGRP:Музыка
 rtmp://stream.mediawork.cz/retrotv/retrotvHQ1
