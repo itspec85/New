@@ -2404,9 +2404,6 @@ http://de1se01.v2beat.live/playlist.m3u8
 #EXTINF:-1 tvg-id="viva-rus" tvg-name="VIVA Russia" tvg-logo="https://avatars.mds.yandex.net/i?id=fc4c85af0e3d74647e44bd6c6b02ad559efb59f9-9604624-images-thumbs&n=13" group-title="Музыка", VIVA Russia HD
 #EXTGRP:Музыка
 https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=_wOT8D48-xC6nXIf7WKT8w&e=2074209260&scheme=https
-#EXTINF:-1 tvg-name="XITE Hits" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300004RH_20231024T231908SQUARE.png_20231024231909.png" group-title="Музыка", XITE Hits
-#EXTGRP:Музыка
-https://xite-rakuten.amagi.tv/playlist.m3u8
 
 
 
