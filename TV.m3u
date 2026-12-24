@@ -3049,18 +3049,9 @@ https://bl.rutube.ru/livestream/673b559e08f8b99d65a4e8fbbceb911b/index.m3u8?s=a0
 
 
 
-#EXTINF:-1 tvg-name="APA TV" tvg-logo="https://avatars.mds.yandex.net/i?id=dd9eda528dca49598daec48e3aeefc4326628bd3-6946654-images-thumbs&n=13" group-title="Азербайджан", APA TV
-#EXTGRP:Азербайджан
-http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380871&extension=ts
 #EXTINF:-1 tvg-name="ARB 24" tvg-logo="https://i.imgur.com/mtvIFyq.png" group-title="Азербайджан", ARB 24
 #EXTGRP:Азербайджан
 https://operativmm.az/tvs/arb24/stream/index.m3u8
-#EXTINF:-1 tvg-name="ARB Canli Az" tvg-logo="http://epg.one/img/2635.png" group-title="Азербайджан", ARB Canli AZ
-#EXTGRP:Азербайджан
-http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380870&extension=ts
-#EXTINF:-1 tvg-id="arb-gunes" tvg-name="ARB Gunes HD" tvg-logo="http://epg.one/img/2552.png" group-title="Азербайджан", ARB Gunes HD
-#EXTGRP:Азербайджан
-http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380868&extension=ts
 #EXTINF:-1 tvg-name="Ayaz TV" tvg-logo="https://vipotv.com/wp-content/uploads/2024/07/ayaz-tv-izle-vipotv.png" group-title="Азербайджан", Ayaz TV
 #EXTGRP:Азербайджан
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
@@ -3076,18 +3067,9 @@ https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 tvg-name="Baku TV AZ" tvg-logo="http://epg.one/img/9144.png" group-title="Азербайджан", Baku TV AZ
 #EXTGRP:Азербайджан
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
-#EXTINF:-1 tvg-id="cbc-az" tvg-name="CBC AZ" tvg-logo="http://epg.one/img/2158.png" group-title="Азербайджан", CBC AZ
-#EXTGRP:Азербайджан
-http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380863&extension=ts
 #EXTINF:-1 tvg-name="Dünya TV" tvg-logo="https://i.imgur.com/A3yaU4J.png" group-title="Азербайджан", Dünya TV
 #EXTGRP:Азербайджан
 https://stream.dunyatv.az/live/dunyatv.m3u8
-#EXTINF:-1 tvg-name="EL TV" tvg-logo="https://avatars.mds.yandex.net/i?id=c8e9e0b3529df471f0814c2e6895aeddf23cc67f-5219442-images-thumbs&n=13" group-title="Азербайджан", EL TV
-#EXTGRP:Азербайджан
-http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380860&extension=ts
-#EXTINF:-1 tvg-id="ictimai-tv" tvg-name="Ictimai TV" tvg-logo="http://epg.one/img/2555.png" group-title="Азербайджан", Ictimai TV AZ
-#EXTGRP:Азербайджан
-http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380859&extension=ts
 #EXTINF:-1 tvg-name="Kanal S" tvg-logo="https://avatars.mds.yandex.net/i?id=033d57eb5fa296e58805115c83b8d536cdb78f69-3726110-images-thumbs&n=13" group-title="Азербайджан", Kanal S
 #EXTGRP:Азербайджан
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
@@ -3100,15 +3082,9 @@ http://tv.mobyservice.ru/livetv/index.m3u8
 #EXTINF:-1 tvg-name="Mahni TV" tvg-logo="https://pokitv.com/wp-content/uploads/2026/05/mahni-tv.png" group-title="Азербайджан", Mahni TV
 #EXTGRP:Азербайджан
 https://mahnitvonline.xyz/mahnitv/index.m3u8
-#EXTINF:-1 tvg-name="Mədəniyyət TV" tvg-logo="http://epg.one/img/2557.png" group-title="Азербайджан", Mədəniyyət TV
-#EXTGRP:Азербайджан
-http://str.yodacdn.net/medeniyyettele/playlist.m3u8
 #EXTINF:-1 tvg-name="Musi̇c Azerbaycan" tvg-logo="https://avatars.mds.yandex.net/i?id=c800412a2dc527ac7e5333394e5c9190abed29a9-4055050-images-thumbs&n=13" group-title="Азербайджан", Musi̇c Azerbaycan
 #EXTGRP:Азербайджан
 http://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
-#EXTINF:-1 tvg-name="Real TV" tvg-logo="https://avatars.mds.yandex.net/i?id=ae8d81adcc8b8f1d646ed5f4d1952c2a26087897-12940477-images-thumbs&n=13" group-title="Азербайджан", Real TV
-#EXTGRP:Азербайджан
-http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380854&extension=ts
 #EXTINF:-1 tvg-name="Show Plus TV" tvg-logo="https://avatars.mds.yandex.net/i?id=ce94a91bebe014ab249dd22ae87fa32c61149ded-5869427-images-thumbs&n=13" group-title="Азербайджан", Show Plus TV
 #EXTGRP:Азербайджан
 https://rtmp.showplus.tv/hls/myshow.m3u8
