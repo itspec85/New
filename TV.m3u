@@ -3058,12 +3058,15 @@ http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380868&extensi
 #EXTINF:-1 tvg-name="Ayaz TV" tvg-logo="https://vipotv.com/wp-content/uploads/2024/07/ayaz-tv-izle-vipotv.png" group-title="Азербайджан", Ayaz TV
 #EXTGRP:Азербайджан
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+#EXTINF:-1 tvg-name="Azad TV" tvg-logo="http://epg.one/img/2559.png" group-title="Азербайджан", Azad TV
+#EXTGRP:Азербайджан
+https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-name="AzStar TV" tvg-logo="https://avatars.mds.yandex.net/i?id=2542ac328fd08d939b3aad4a83874c6695d2c4e3-5185705-images-thumbs&n=13" group-title="Азербайджан", AzStar TV
 #EXTGRP:Азербайджан
 http://live.azstartv.com/azstar/azstar_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="aztv" tvg-name="AzTV" tvg-logo="http://epg.one/img/2134.png" group-title="Азербайджан", AzTV
 #EXTGRP:Азербайджан
-http://str.yodacdn.net/azertv/playlist.m3u8
+https://operativmm.az/tvs/az/stream9/index.m3u8
 #EXTINF:-1 tvg-name="Baku TV AZ" tvg-logo="http://epg.one/img/9144.png" group-title="Азербайджан", Baku TV AZ
 #EXTGRP:Азербайджан
 https://rtmp.baku.tv/hls/bakutv_1080p.m3u8
