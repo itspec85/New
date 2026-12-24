@@ -3157,6 +3157,18 @@ http://timeshift.arpinet.am/233/mpegts
 #EXTINF:-1 tvg-name="7 Канал KG" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/v1764115193/wnzqqraawj1oebrqgpdp.png" group-title="Киргизия", 7 Канал KG
 #EXTGRP:Киргизия
 https://kgtv.online/live/7_kanal/0.m3u8
+#EXTINF:-1 tvg-name="АЛА-ТОО 24" tvg-logo="https://res.cloudinary.com/drtfotkc8/image/upload/f_auto,q_auto/v1790270567/pcib0mid4sbk0x6lqook.png" group-title="Киргизия", KG: АЛА-ТОО 24
+#EXTGRP:Киргизия
+https://kgtv.online/live/alatoo24/chunklist_w1210136565.m3u8
+#EXTINF:-1 tvg-id="utrk-balastan-kg" tvg-name="УТРК Баластан [KG]" tvg-logo="https://abc.doas.top/picons/utrk-balastan-kg.png" group-title="Киргизия", KG: УТРК Баластан
+#EXTGRP:Киргизия
+https://kgtv.online/live/utrk/chunklist_w1037221610.m3u8
+#EXTINF:-1 tvg-id="utrk-madanyat-kg" tvg-name="УТРК Маданият [KG]" tvg-logo="https://abc.doas.top/picons/utrk-madanyat-kg.png" group-title="Киргизия", KG: УТРК Маданият
+#EXTGRP:Киргизия
+https://kgtv.online/live/madaniyat/chunklist_w631758037.m3u8
+#EXTINF:-1 tvg-id="utrk-muzyka-kg" tvg-name="УТРК Музыка [KG]" tvg-logo="https://abc.doas.top/picons/utrk-muzyka-kg.png" group-title="Киргизия", KG: УТРК Музыка
+#EXTGRP:Киргизия
+https://kgtv.online/live/muzyka/chunklist_w952237967.m3u8
 #EXTINF:-1 tvg-id="lubimy-kg" tvg-name="Любимый [KG]" tvg-logo="https://abc.doas.top/picons/lubimy-kg.png" group-title="Киргизия", Любимый KG
 #EXTGRP:Киргизия
 https://kgtv.online/live/lyubimyy/playlist.m3u8
@@ -3286,6 +3298,9 @@ https://iptv.itv.uz/hls/live/t/Yv8TO7PtCQ-DJIbxOr9N_g/e/1799038269/4000/index.m3
 #EXTINF:-1 tvg-name="ITV Music" tvg-logo="https://i.postimg.cc/MTbNhVZc/i-TV-Music-Logo.png" group-title="Узбекистан", ITV Music
 #EXTGRP:Узбекистан
 https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3u8
+#EXTINF:-1 tvg-id="kinoteatr-uz" tvg-name="Kinoteatr [UZ]" tvg-logo="http://epg.one/img/2652.png" group-title="Узбекистан", Kinoteatr UZ
+#EXTGRP:Узбекистан
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
 #EXTINF:-1 tvg-name="My5 International" tvg-logo="https://m3u.usite.pro/tv/my5i.png" group-title="Узбекистан", My5 International
 #EXTGRP:Узбекистан
 https://st.my5.media/hls/fullhd/tracks-v1a1/mono.m3u8
