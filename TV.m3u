@@ -504,7 +504,7 @@ https://ucdn.beetv.kz/bpk-tv/000003174/tve/index.m3u8
 http://176.113.48.221:8986/80
 #EXTINF:-1 tvg-id="dozhd" tvg-name="Дождь" tvg-logo="http://epg.one/img/2399.png" group-title="Познавательные", Дождь
 #EXTGRP:Познавательные
-http://portal.ott.pink/C5UK_DozhdSD/mpegts?token=9ED1CC22511FE66191AD465072EEE8DF
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
 #EXTINF:-1 tvg-id="doktor" tvg-name="Доктор" tvg-logo="http://epg.one/img/16.png" group-title="Познавательные", Доктор
 #EXTGRP:Познавательные
 http://45.11.139.43:8555/doctor/index.m3u8
@@ -516,7 +516,7 @@ https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=K8
 https://ucdn.beetv.kz/bpk-tv/000000146/tve/index.m3u8
 #EXTINF:-1 tvg-id="drive" tvg-name="Драйв" tvg-logo="http://epg.one/img/2443.png" group-title="Познавательные", Драйв
 #EXTGRP:Познавательные
-http://185.46.16.239:8000/Drayv
+http://tv.ttk.mx:9039
 #EXTINF:-1 tvg-id="eda-hd-int" tvg-name="Еда Премиум Международный" tvg-logo="http://epg.one/img/930.png" group-title="Познавательные", Еда Премиум Международный
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000000588/tve/index.m3u8
