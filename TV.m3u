@@ -2677,9 +2677,6 @@ http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
 #EXTINF:-1 tvg-id="zapad-24" tvg-name="Запад 24 HD" tvg-logo="http://epg.one/img/7703.png" group-title="Региональные РФ", Запад 24 HD
 #EXTGRP:Региональные РФ
 https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/track_105_6ee52196/chunklist.m3u8
-#EXTINF:-1 tvg-name="Илли ТВ" tvg-logo="https://avatars.mds.yandex.net/i?id=a8367c659ad87549d38828d47773270db6ff84da-5218867-images-thumbs&n=13" group-title="Региональные РФ", Илли ТВ
-#EXTGRP:Региональные РФ
-https://bl.rutube.ru/livestream/eda2da42eea89951e4135141a30915f7/index.m3u8?s=nbZ4ooGORESUVz28fEE4Zg&e=2074209254&scheme=https
 #EXTINF:-1 tvg-name="Импульс Севера" tvg-logo="https://avatars.mds.yandex.net/i?id=15754c0f494488763fe9b044be3a9ea97125eff3-16296320-images-thumbs&n=13" group-title="Региональные РФ", Импульс Севера
 #EXTGRP:Региональные РФ
 https://bl.rutube.ru/livestream/342a3e4f3c9bb0d7830a52af0d956c44/index.m3u8?s=5VGlEXI4SUG_gChD26oZWA&e=2095122250&scheme=https
@@ -2734,9 +2731,6 @@ https://bl.rutube.ru/livestream/b04fc212802bbf7ec94768c029e54aa9/index.m3u8?s=dN
 #EXTINF:-1 tvg-id="lipeckoe-vremia" tvg-name="Липецкое время" tvg-logo="http://epg.one/img/5810.png" group-title="Региональные РФ", Липецкое время
 #EXTGRP:Региональные РФ
 https://bl.rutube.ru/livestream/23afd7debed1cfc7a8efa0827c24d836/index.m3u8?s=IIGSgCihsjCFon7cutyNmQ&e=2074209242&scheme=https
-#EXTINF:-1 tvg-id="ltv-lubercy" tvg-name="ЛТВ (Люберцы)" tvg-logo="https://avatars.mds.yandex.net/i?id=c80c6b4933156dc4e29bd5711466cc12064177c4-4869221-images-thumbs&n=13" group-title="Региональные РФ", ЛТВ (Люберцы)
-#EXTGRP:Региональные РФ
-https://bl.rutube.ru/livestream/067561b5754d0b7844762fa92939716b/index.m3u8?s=I9EBDeu-SfqQcXoSOxH2yg&e=2074209233&scheme=https
 #EXTINF:-1 tvg-name="Луганск 24" tvg-logo="https://avatars.mds.yandex.net/i?id=2bf7af2d105e5cccdb521e753bfc76fb5433d906-5231073-images-thumbs&n=13" group-title="Региональные РФ", Луганск 24
 #EXTGRP:Региональные РФ
 https://streaming.televizor-24-tochka.ru/live/29.m3u8
@@ -3010,9 +3004,6 @@ http://tele2dvrnat01-02.cdnvideo.ru/stream/TatTVR_efir_chelny/hls/1280x720@2704/
 #EXTINF:-1 tvg-id="echotv24" tvg-name="Эхо 24 ТВ Новоуральск" tvg-logo="http://epg.one/img/6776.png" group-title="Региональные РФ", Эхо 24 ТВ Новоуральск
 #EXTGRP:Региональные РФ
 http://stream.novouralsk-news.ru/echotv24/live.m3u8
-#EXTINF:-1 tvg-id="echotv" tvg-name="Эхо ТВ" tvg-logo="https://cdn.epg.one/img/2479.png" group-title="Региональные РФ", Эхо ТВ
-#EXTGRP:Региональные РФ
-http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="yugra" tvg-name="Югра" tvg-logo="https://cdn.epg.one/img/4640.png" group-title="Региональные РФ", Югра
 #EXTGRP:Региональные РФ
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
