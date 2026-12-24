@@ -2314,6 +2314,9 @@ http://185.121.1.163:8083/THTMusic/index.m3u8
 #EXTINF:-1 tvg-id="tnt-music" tvg-name="FON music" tvg-logo="http://epg.one/img/680.png" group-title="Музыка", FON music HD
 #EXTGRP:Музыка
 http://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="Hindi Hits" tvg-logo="https://i.imgur.com/WBRh4FJ.jpeg" group-title="Музыка", Hindi Hits
+#EXTGRP:Музыка
+http://146.59.253.52:8080/hindihitshd/index.m3u8
 #EXTINF:-1 tvg-name="Kiss Kiss Italia HD" tvg-logo="http://epg.one/img/6117.png" group-title="Музыка", Kiss Kiss Italia HD
 #EXTGRP:Музыка
 https://59253971be783.streamlock.net/KKTV01/livestream/playlist.m3u8
@@ -2380,6 +2383,9 @@ https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="PowerTürk Taptaze" tvg-logo="https://avatars.mds.yandex.net/i?id=8f62acd14defc8a5f65648d9b41d2e78163b3701-3689559-images-thumbs&n=13" group-title="Музыка", PowerTürk Taptaze
 #EXTGRP:Музыка
 https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Punjabi Hits" tvg-logo="https://dtil.tmsimg.com/assets/s143691_ld_h15_aa.png?lock=720x540" group-title="Музыка", Punjabi Hits
+#EXTGRP:Музыка
+https://livingindiaottlive.akamaized.net/punjabihits/index.m3u8
 #EXTINF:-1 tvg-name="Qmusic" tvg-logo="https://avatars.mds.yandex.net/i?id=8f872ec51e438afb20c0f6a0c85ee2a65c549211-12980749-images-thumbs&n=13" group-title="Музыка", Qmusic
 #EXTGRP:Музыка
 http://timeshift.arpinet.am/233/index.m3u8
@@ -3082,6 +3088,12 @@ http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380860&extensi
 #EXTINF:-1 tvg-id="ictimai-tv" tvg-name="Ictimai TV" tvg-logo="http://epg.one/img/2555.png" group-title="Азербайджан", Ictimai TV AZ
 #EXTGRP:Азербайджан
 http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380859&extension=ts
+#EXTINF:-1 tvg-name="Kanal S" tvg-logo="https://avatars.mds.yandex.net/i?id=033d57eb5fa296e58805115c83b8d536cdb78f69-3726110-images-thumbs&n=13" group-title="Азербайджан", Kanal S
+#EXTGRP:Азербайджан
+https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
+#EXTINF:-1 tvg-name="Kapaz TV" tvg-logo="https://avatars.mds.yandex.net/i?id=13139f146f756c4aad6f8300915c9f9b84db9182-4248462-images-thumbs&n=13" group-title="Азербайджан", Kapaz TV
+#EXTGRP:Азербайджан
+http://85.132.78.122:8050/hls/stream/index.m3u8
 #EXTINF:-1 tvg-name="LiveTV" tvg-logo="https://i.postimg.cc/9Xnf67CM/livetv-az-turk-and-azerbaijan-logo.webp" group-title="Азербайджан", LiveTV
 #EXTGRP:Азербайджан
 http://tv.mobyservice.ru/livetv/index.m3u8
