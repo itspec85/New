@@ -3298,9 +3298,6 @@ https://iptv.itv.uz/hls/live/t/iR8iDnzqJIQrEetuXnP3iA/e/1799038327/4001/index.m3
 #EXTINF:-1 tvg-id="kinoteatr-uz" tvg-name="Kinoteatr [UZ]" tvg-logo="http://epg.one/img/2652.png" group-title="Узбекистан", Kinoteatr UZ
 #EXTGRP:Узбекистан
 http://185.121.1.163:8083/Kinoteatr/index.m3u8
-#EXTINF:-1 tvg-name="My5 International" tvg-logo="https://m3u.usite.pro/tv/my5i.png" group-title="Узбекистан", My5 International
-#EXTGRP:Узбекистан
-https://st.my5.media/hls/fullhd/tracks-v1a1/mono.m3u8
 
 
 
