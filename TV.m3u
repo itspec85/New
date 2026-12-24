@@ -2014,18 +2014,12 @@ https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 tvg-id="match-nash-sport" tvg-name="Матч! Страна" tvg-logo="http://epg.one/img/2042.png" group-title="Спорт", МАТЧ! СТРАНА
 #EXTGRP:Спорт
 https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
-#EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1" tvg-logo="http://epg.one/img/2044.png" group-title="Спорт", Матч! Футбол 1
-#EXTGRP:Спорт
-http://tv.ttk.mx:9108
 #EXTINF:-1 tvg-id="match-football1" tvg-name="Матч! Футбол 1 HD" tvg-logo="http://epg.one/img/2044.png" group-title="Спорт", Матч! Футбол 1 HD
 #EXTGRP:Спорт
-https://fr-01.smotret-televizor.sbs/live/aeqvd35RU3T_Yy-M.m3u8
-#EXTINF:-1 tvg-id="match-football2" tvg-name="Матч! Футбол 2" tvg-logo="http://epg.one/img/1042.png" group-title="Спорт", Матч! Футбол 2
-#EXTGRP:Спорт
-http://91.205.196.7:8000/play/a030
+http://tv.ttk.mx:9108
 #EXTINF:-1 tvg-id="match-football2" tvg-name="Матч! Футбол 2 HD" tvg-logo="http://epg.one/img/1042.png" group-title="Спорт", Матч! Футбол 2 HD
 #EXTGRP:Спорт
-https://fr-01.smotret-televizor.sbs/live/mzcUAcZtHzC4x7lf.m3u8
+http://tv.ttk.mx:9111
 #EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3" tvg-logo="http://epg.one/img/2005.png" group-title="Спорт", Матч! Футбол 3
 #EXTGRP:Спорт
 http://185.57.68.33/110/index.m3u8
@@ -2173,12 +2167,15 @@ http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="setanta3-ge" tvg-name="Setanta Sports 3 Georgia" tvg-logo="http://epg.one/img/7783.png" group-title="Спорт", Setanta Sports 3 GE
 #EXTGRP:Спорт
 http://85.117.61.84/setanta3/index.m3u8
+#EXTINF:-1 tvg-name="Sky Racing 1" tvg-logo="https://i.imgur.com/Hf0EiaW.png" group-title="Спорт", Sky Racing 1
+#EXTGRP:Спорт
+https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky Racing 2" tvg-logo="https://i.imgur.com/TxQvFnQ.png" group-title="Спорт", Sky Racing 2
+#EXTGRP:Спорт
+https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
 #EXTINF:-1 tvg-id="sky-sports-apl" tvg-name="Sky Sports Premier League [UK]" tvg-logo="http://epg.one/img/4569.png" group-title="Спорт", Sky Sports Premiere League UK
 #EXTGRP:Спорт
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=oObmp1dO48FmEKhyszr1rQ&e=2074209265&scheme=https
-#EXTINF:-1 tvg-id="sky-sports-racing" tvg-name="Sky Sports Racing [UK]" tvg-logo="http://epg.one/img/4575.png" group-title="Спорт", Sky Sports Racing UK
-#EXTGRP:Спорт
-https://bl.rutube.ru/livestream/362d68a2d5d5b48dbf23522573e64d57/index.m3u8?s=pL6CJI7-3AnTuaT3pYeqYg&e=2097886398&scheme=https
 #EXTINF:-1 tvg-id="sky-sports-tennis" tvg-name="Sky Sports Tennis [UK]" tvg-logo="http://epg.one/img/9400.png" group-title="Спорт", Sky Sports Tennis HD UK
 #EXTGRP:Спорт
 https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=Yz-1aGV40bGEy8WEbP7DMw&e=2067730155&scheme=https
