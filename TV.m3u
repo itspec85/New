@@ -2452,9 +2452,21 @@ https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?s=zX
 #EXTINF:-1 tvg-name="Spirit TV HD" tvg-logo="http://epg.one/img/4657.png" group-title="Музыка", Spirit Tv HD
 #EXTGRP:Музыка
 http://cdnlive.myspirit.tv/LS-ATL-43240-2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Trace Brazuca" tvg-logo="https://avatars.mds.yandex.net/i?id=0dbd9bbd22a21bc5fa5ba2a611c9504c12dc7fed-11377357-images-thumbs&n=13" group-title="Музыка", Trace Brazuca
+#EXTINF:-1 tvg-name="Trace Africa" tvg-logo="https://i.imgur.com/kPUkoS7.png" group-title="Музыка", Trace Africa
+#EXTGRP:Музыка
+https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8
+#EXTINF:-1 tvg-name="Trace Afrikora" tvg-logo="https://i.imgur.com/CQDdnhp.png" group-title="Музыка", Trace Afrikora
+#EXTGRP:Музыка
+https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8
+#EXTINF:-1 tvg-name="Trace Ayiti" tvg-logo="https://i.imgur.com/KkJ6fet.png" group-title="Музыка", Trace Ayiti
+#EXTGRP:Музыка
+https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
+#EXTINF:-1 tvg-name="Trace Brazuca" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b7/Trace_Brasil_logo.PNG" group-title="Музыка", Trace Brazuca
 #EXTGRP:Музыка
 https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
+#EXTINF:-1 tvg-id="trace-carib-fr" tvg-name="Trace Caribbean [FR]" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" group-title="Музыка", Trace Caribbean
+#EXTGRP:Музыка
+https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
 #EXTINF:-1 tvg-id="trace-urban" tvg-name="Trace Urban" tvg-logo="http://epg.one/img/5597.png" group-title="Музыка", Trace Urban
 #EXTGRP:Музыка
 https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8
