@@ -472,9 +472,6 @@ https://ucdn.beetv.kz/bpk-tv/000001921/tve/index.m3u8
 #EXTINF:-1 tvg-id="appetitny" tvg-name="Аппетитный HD" tvg-logo="http://epg.one/img/9331.png" group-title="Познавательные", Аппетитный HD
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000008877/tve/index.m3u8
-#EXTINF:-1 tvg-id="arsenaltv" tvg-name="Арсенал ТВ" tvg-logo="http://epg.one/img/2768.png" group-title="Познавательные", Арсенал HD
-#EXTGRP:Познавательные
-https://str2.tvcom.uz/96/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="art-tv" tvg-name="Арт" tvg-logo="http://epg.one/img/9080.png" group-title="Познавательные", Арт
 #EXTGRP:Познавательные
 http://89.104.114.24:8080/art/index.m3u8?token=test
@@ -484,9 +481,6 @@ http://176.113.48.221:8986/39
 #EXTINF:-1 tvg-id="bolshaya-azia" tvg-name="Большая Азия HD" tvg-logo="http://epg.one/img/2417.png" group-title="Познавательные", Большая Азия HD
 #EXTGRP:Познавательные
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="v-mire-zhivotnyx-hd" tvg-name="В мире животных" tvg-logo="http://epg.one/img/2498.png" group-title="Познавательные", В мире животных HD
-#EXTGRP:Познавательные
-https://str5.tvcom.uz/82/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-name="Вера 24" tvg-logo="https://i.imgur.com/Qer5Lnh.png" group-title="Познавательные", Вера 24
 #EXTGRP:Познавательные
 https://5d23269b3ec0c.streamlock.net/WEB_Vera24/Vera24.stream/playlist.m3u8
@@ -505,12 +499,6 @@ http://45.11.139.43:8555/vremya/index.m3u8
 #EXTINF:-1 tvg-id="dialogi-o-rybalke" tvg-name="Диалоги о рыбалке" tvg-logo="http://epg.one/img/2627.png" group-title="Познавательные", Диалоги о рыбалке
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000003174/tve/index.m3u8
-#EXTINF:-1 tvg-id="dikaya-oxota-hd" tvg-name="Дикая охота" tvg-logo="http://epg.one/img/2483.png" group-title="Познавательные", Дикая охота HD
-#EXTGRP:Познавательные
-https://str5.tvcom.uz/203/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
-#EXTINF:-1 tvg-id="dikaya-rybalka-hd" tvg-name="Дикая рыбалка" tvg-logo="http://epg.one/img/2484.png" group-title="Познавательные", Дикая рыбалка HD
-#EXTGRP:Познавательные
-https://str5.tvcom.uz/226/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="dikiy" tvg-name="Дикий" tvg-logo="http://epg.one/img/2283.png" group-title="Познавательные", Дикий
 #EXTGRP:Познавательные
 http://176.113.48.221:8986/80
@@ -538,9 +526,6 @@ https://ucdn.beetv.kz/bpk-tv/000008065/tve/index.m3u8
 #EXTINF:-1 tvg-id="zhivaya-planeta" tvg-name="Живая планета" tvg-logo="http://epg.one/img/2432.png" group-title="Познавательные", Живая планета
 #EXTGRP:Познавательные
 https://cdn.rostelekom-cdn.sbs/live/AUROCpTCTMOh-DeR.m3u8
-#EXTINF:-1 tvg-id="zhivi" tvg-name="Живи" tvg-logo="http://epg.one/img/113.png" group-title="Познавательные", ЖИВИ!
-#EXTGRP:Познавательные
-https://str2.tvcom.uz/71/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="zhivi-aktivno" tvg-name="Живи активно" tvg-logo="http://epg.one/img/5881.png" group-title="Познавательные", Живи Активно HD
 #EXTGRP:Познавательные
 http://176.113.48.221:8986/55
@@ -550,9 +535,6 @@ https://streaming.televizor-24-tochka.ru/live/25-req_offset_28000000-req_window_
 #EXTINF:-1 tvg-id="zagorodnaya-zhizn" tvg-name="Загородная Жизнь" tvg-logo="http://epg.one/img/2298.png" group-title="Познавательные", Загородная Жизнь
 #EXTGRP:Познавательные
 http://185.57.68.33/40/mpegts
-#EXTINF:-1 tvg-id="zagorodny" tvg-name="Загородный" tvg-logo="http://epg.one/img/2463.png" group-title="Познавательные", Загородный
-#EXTGRP:Познавательные
-https://str2.tvcom.uz/97/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="zagorodny-int" tvg-name="Загородный International" tvg-logo="http://epg.one/img/2513.png" group-title="Познавательные", Загородный International
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=fGF80rX9QohIJizmjd4pNw&e=2074209219&scheme=https
@@ -589,9 +571,6 @@ https://cdn.rostelekom-cdn.sbs/live/wiHBNats6iy1Hsdh.m3u8
 #EXTINF:-1 tvg-id="mir-uvlecheniy" tvg-name="Кто куда" tvg-logo="http://epg.one/img/2467.png" group-title="Познавательные", Кто куда
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001377/tve/index.m3u8
-#EXTINF:-1 tvg-id="kuxnia-tv" tvg-name="Кухня ТВ" tvg-logo="http://epg.one/img/614.png" group-title="Познавательные", Кухня ТВ
-#EXTGRP:Познавательные
-https://str2.tvcom.uz/19/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-name="Мото Драйв" tvg-logo="https://avatars.mds.yandex.net/i?id=b0871a2e7a83f61d5ccefe8126253efee7818fc0-10807817-images-thumbs&n=13" group-title="Познавательные", Мото Драйв
 #EXTGRP:Познавательные
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
@@ -619,9 +598,6 @@ https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
 #EXTINF:-1 tvg-id="nauka-20" tvg-name="Наука 2.0" tvg-logo="http://epg.one/img/723.png" group-title="Познавательные", Наука 2.0
 #EXTGRP:Познавательные
 http://vod.tuva.ru/nauka2/index.m3u8
-#EXTINF:-1 tvg-id="nasha-sibir" tvg-name="Наша Сибирь" tvg-logo="http://epg.one/img/4444.png" group-title="Познавательные", Наша Сибирь HD
-#EXTGRP:Познавательные
-https://str5.tvcom.uz/164/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="nasha-tema" tvg-name="Наша тема" tvg-logo="http://epg.one/img/2433.png" group-title="Познавательные", Наша тема
 #EXTGRP:Познавательные
 http://live-3.otcnet.ru/nashatema/index.m3u8
@@ -652,9 +628,6 @@ https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 tvg-name="Общественная Служба Новостей HD" tvg-logo="http://epg.one/img/6744.png" group-title="Познавательные", Общественная Служба Новостей HD
 #EXTGRP:Познавательные
 https://osnmedia.servicecdn.ru/streams/17603_88089/1080n/index.m3u8
-#EXTINF:-1 tvg-id="ocean-tv" tvg-name="Океан ТВ" tvg-logo="http://epg.one/img/55.png" group-title="Познавательные", Океан
-#EXTGRP:Познавательные
-https://str5.tvcom.uz/175/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="oruzhie" tvg-name="Оружие" tvg-logo="http://epg.one/img/2430.png" group-title="Познавательные", Оружие
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000000308/tve/index.m3u8
@@ -664,18 +637,12 @@ http://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-name="Охота и Рыбалка" tvg-logo="http://epg.one/img/2419.png" group-title="Познавательные", Охота и Рыбалка
 #EXTGRP:Познавательные
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
-#EXTINF:-1 tvg-id="oxotnik-i-rybolov-hd" tvg-name="Охотник и рыболов HD" tvg-logo="http://epg.one/img/1681.png" group-title="Познавательные", Охотник и Рыболов HD
-#EXTGRP:Познавательные
-https://str5.tvcom.uz/154/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="oxotnik-i-rybolov-int" tvg-name="Охотник и Рыболов International" tvg-logo="https://epg.iptvx.one/picons/oxotnik-i-rybolov-int.png" group-title="Познавательные", Охотник и Рыболов International
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=k3XzMAcprnWLf7qzlawecA&e=2074209218&scheme=https
 #EXTINF:-1 tvg-name="Первый библиотечный" tvg-logo="https://avatars.mds.yandex.net/i?id=5d6a3e88d04e00ce8116160a989becc976ecf5fc-13619621-images-thumbs&n=13" group-title="Познавательные", Первый библиотечный
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/0ec51e679d76f100fc9143dca1e8a197/index.m3u8?s=whV_Oj741sJqAWkM24tU9Q&e=2097886293&scheme=https
-#EXTINF:-1 tvg-id="eureka-hd" tvg-name="Первый Космический" tvg-logo="http://epg.one/img/2310.png" group-title="Познавательные", Первый космический HD
-#EXTGRP:Познавательные
-https://str5.tvcom.uz/155/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-name="Первый медицинский канал" tvg-logo="https://avatars.mds.yandex.net/i?id=9494f3a37664c7da5f8f894e7169af2497116e6e-10767708-images-thumbs&n=13" group-title="Познавательные", Первый медицинский канал
 #EXTGRP:Познавательные
 https://rq3qltxnbx1.a.trbcdn.net/livemaster/8hwxnq4s0v_efir0_tcode1080p/playlist.m3u8
@@ -700,9 +667,6 @@ https://ucdn.beetv.kz/bpk-tv/000002991/tve/index.m3u8
 #EXTINF:-1 tvg-id="poliottv" tvg-name="Полёт ТВ" tvg-logo="https://epg.iptvx.one/picons/poliottv.png" group-title="Познавательные", Полёт ТВ
 #EXTGRP:Познавательные
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
-#EXTINF:-1 tvg-id="prikluchenia-hd" tvg-name="Приключения HD" tvg-logo="http://epg.one/img/2311.png" group-title="Познавательные", Приключения HD
-#EXTGRP:Познавательные
-https://str2.tvcom.uz/159/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="pro-business" tvg-name="ПРО бизнес" tvg-logo="http://epg.one/img/2753.png" group-title="Познавательные", ПРО Бизнес
 #EXTGRP:Познавательные
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
@@ -781,9 +745,6 @@ http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 tvg-id="tochka-otryva" tvg-name="Точка отрыва" tvg-logo="http://epg.one/img/617.png" group-title="Познавательные", Точка отрыва
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000003208/tve/index.m3u8
-#EXTINF:-1 tvg-id="hd-life" tvg-name="Точка.РФ" tvg-logo="http://epg.one/img/415.png" group-title="Познавательные", Точка.РФ HD
-#EXTGRP:Познавательные
-https://str5.tvcom.uz/75/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="tri-angela" tvg-name="Три ангела" tvg-logo="http://epg.one/img/2469.png" group-title="Познавательные", Три ангела
 #EXTGRP:Познавательные
 https://hls.tv.3angels.ru/stream/HQ.m3u8
@@ -886,9 +847,6 @@ http://88.212.15.50/live/test_h2/playlist.m3u8
 #EXTINF:-1 tvg-id="id-xtra-eu" tvg-name="ID Xtra Европа" tvg-logo="http://epg.one/img/2507.png" group-title="Познавательные", Investigation Discovery
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=9ph2oHgOlcHHzCR4_0qHTg&e=2096374996&scheme=https
-#EXTINF:-1 tvg-id="insight-tv-hd" tvg-name="Insight TV HD" tvg-logo="http://epg.one/img/2800.png" group-title="Познавательные", Insight TV HD
-#EXTGRP:Познавательные
-https://str2.tvcom.uz/158/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="foodman-club" tvg-name="Joy Cook" tvg-logo="https://avatars.mds.yandex.net/i?id=3be2313cf01994908be7c660e1cc280cd8a0d1ba-5334622-images-thumbs&n=13" group-title="Познавательные", Joy Cook
 #EXTGRP:Познавательные
 http://stitch.teletarget.ru/vintera/joycook/index.m3u8
@@ -1060,9 +1018,6 @@ https://ucdn.beetv.kz/bpk-tv/000002928/tve/index.m3u8
 #EXTINF:-1 tvg-name="Ретро Аниме" tvg-logo="https://avatars.mds.yandex.net/i?id=933aa038d6a7bd94ad2e71fd42ba511dbfa11fc1-12427807-images-thumbs&n=13" group-title="Детские", Ретро Аниме
 #EXTGRP:Детские
 https://bl.rutube.ru/livestream/5cc3ad508ccf825b275c2815ba05d2f7/index.m3u8?s=xgmmCt7T2qPa3qJyzMPHOA&e=2095122207&scheme=https
-#EXTINF:-1 tvg-id="ryzhy" tvg-name="Рыжий" tvg-logo="http://epg.one/img/2437.png" group-title="Детские", Рыжий
-#EXTGRP:Детские
-https://str2.tvcom.uz/98/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 tvg-id="smaylik-tv" tvg-name="Смайл ТВ" tvg-logo="http://epg.one/img/2442.png" group-title="Детские", Смайл ТВ
 #EXTGRP:Детские
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
