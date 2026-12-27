@@ -463,9 +463,6 @@ https://ucdn.beetv.kz/bpk-tv/000000815/tve/index.m3u8
 #EXTINF:-1 tvg-id="avto-plus" tvg-name="Авто Плюс" tvg-logo="http://epg.one/img/153.png" group-title="Познавательные", Авто Плюс
 #EXTGRP:Познавательные
 http://176.113.48.221:8986/133
-#EXTINF:-1 tvg-id="akwatv" tvg-name="Аква ТВ" tvg-logo="https://epg.iptvx.one/picons/akwatv.png" group-title="Познавательные", Аква ТВ
-#EXTGRP:Познавательные
-http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 tvg-id="anekdottv" tvg-name="Анекдот тв" tvg-logo="http://epg.one/img/2760.png" group-title="Познавательные", Анекдот тв
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001921/tve/index.m3u8
@@ -571,9 +568,6 @@ https://cdn.rostelekom-cdn.sbs/live/wiHBNats6iy1Hsdh.m3u8
 #EXTINF:-1 tvg-id="mir-uvlecheniy" tvg-name="Кто куда" tvg-logo="http://epg.one/img/2467.png" group-title="Познавательные", Кто куда
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001377/tve/index.m3u8
-#EXTINF:-1 tvg-name="Мото Драйв" tvg-logo="https://avatars.mds.yandex.net/i?id=b0871a2e7a83f61d5ccefe8126253efee7818fc0-10807817-images-thumbs&n=13" group-title="Познавательные", Мото Драйв
-#EXTGRP:Познавательные
-http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 tvg-id="moya-planeta" tvg-name="Моя Планета" tvg-logo="http://epg.one/img/675.png" group-title="Познавательные", Моя Планета
 #EXTGRP:Познавательные
 http://85.117.61.84/planeta/index.m3u8
@@ -601,9 +595,6 @@ http://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-id="nasha-tema" tvg-name="Наша тема" tvg-logo="http://epg.one/img/2433.png" group-title="Познавательные", Наша тема
 #EXTGRP:Познавательные
 http://live-3.otcnet.ru/nashatema/index.m3u8
-#EXTINF:-1 tvg-id="neizvestnaya-planeta" tvg-name="Неизвестная Планета" tvg-logo="https://epg.iptvx.one/picons/neizvestnaya-planeta.png" group-title="Познавательные", Неизвестная Планета
-#EXTGRP:Познавательные
-http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
 #EXTINF:-1 tvg-id="neizvestnaya-rosia" tvg-name="Неизвестная Россия HD" tvg-logo="http://epg.one/img/9015.png" group-title="Познавательные", Неизвестная Россия HD
 #EXTGRP:Познавательные
 #EXTVLCOPT:http-user-agent=ntv
@@ -655,18 +646,12 @@ http://91.186.196.185/hls/hotels/stream.m3u8
 #EXTINF:-1 tvg-id="perec-int" tvg-name="Перец International" tvg-logo="http://epg.one/img/5651.png" group-title="Познавательные", Перец International
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001248/tve/index.m3u8
-#EXTINF:-1 tvg-id="perpetmobile" tvg-name="Перпетуум Мобиле" tvg-logo="https://epg.iptvx.one/picons/perpetmobile.png" group-title="Познавательные", Перпетуум Мобиле
-#EXTGRP:Познавательные
-http://stitch.teletarget.ru/vintera/perpetuummobile/index.m3u8
 #EXTINF:-1 tvg-id="ruskorabl" tvg-name="Плюс Минус 16" tvg-logo="https://avatars.mds.yandex.net/i?id=8e85facbd4eab232179d429a0c72fdb4d53c8e17-3809718-images-thumbs&n=13" group-title="Познавательные", Плюс Минус 16
 #EXTGRP:Познавательные
 http://media.16pm.ru/live/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="poexali" tvg-name="Поехали!" tvg-logo="http://epg.one/img/2350.png" group-title="Познавательные", Поехали!
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000002991/tve/index.m3u8
-#EXTINF:-1 tvg-id="poliottv" tvg-name="Полёт ТВ" tvg-logo="https://epg.iptvx.one/picons/poliottv.png" group-title="Познавательные", Полёт ТВ
-#EXTGRP:Познавательные
-http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 tvg-id="pro-business" tvg-name="ПРО бизнес" tvg-logo="http://epg.one/img/2753.png" group-title="Познавательные", ПРО Бизнес
 #EXTGRP:Познавательные
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
@@ -739,9 +724,6 @@ http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="telekafe" tvg-name="Телекафе" tvg-logo="http://epg.one/img/2304.png" group-title="Познавательные", Телекафе
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000000206/tve/index.m3u8
-#EXTINF:-1 tvg-id="terra-inkognita" tvg-name="Терра Инкогнита" tvg-logo="https://epg.iptvx.one/picons/terra-inkognita.png" group-title="Познавательные", Терра Инкогнита
-#EXTGRP:Познавательные
-http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 tvg-id="tochka-otryva" tvg-name="Точка отрыва" tvg-logo="http://epg.one/img/617.png" group-title="Познавательные", Точка отрыва
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000003208/tve/index.m3u8
@@ -754,9 +736,6 @@ http://176.113.48.221:8986/188
 #EXTINF:-1 tvg-id="uspex" tvg-name="Успех" tvg-logo="http://epg.one/img/2455.png" group-title="Познавательные", Успех
 #EXTGRP:Познавательные
 https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
-#EXTINF:-1 tvg-id="xo4u-vsio-znat" tvg-name="Хочу всё знать" tvg-logo="https://epg.iptvx.one/picons/xo4u-vsio-znat.png" group-title="Познавательные", Хочу всё знать
-#EXTGRP:Познавательные
-http://stitch.teletarget.ru/vintera/hochuvseznat/index.m3u8
 #EXTINF:-1 tvg-name="Царьград" tvg-logo="https://avatars.mds.yandex.net/i?id=46f33f09300ad809b1a94d9de4d261f806f8bc0c-5221767-images-thumbs&n=13" group-title="Познавательные", Царьград
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=fXjHoW_OCoImZKbWyv_iwQ&e=2074209247&scheme=https
@@ -847,9 +826,6 @@ http://88.212.15.50/live/test_h2/playlist.m3u8
 #EXTINF:-1 tvg-id="id-xtra-eu" tvg-name="ID Xtra Европа" tvg-logo="http://epg.one/img/2507.png" group-title="Познавательные", Investigation Discovery
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=9ph2oHgOlcHHzCR4_0qHTg&e=2096374996&scheme=https
-#EXTINF:-1 tvg-id="foodman-club" tvg-name="Joy Cook" tvg-logo="https://avatars.mds.yandex.net/i?id=3be2313cf01994908be7c660e1cc280cd8a0d1ba-5334622-images-thumbs&n=13" group-title="Познавательные", Joy Cook
-#EXTGRP:Познавательные
-http://stitch.teletarget.ru/vintera/joycook/index.m3u8
 #EXTINF:-1 tvg-name="KADR Док" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kadr-dok/picon.png" group-title="Познавательные", KADR Док
 #EXTGRP:Познавательные
 https://live.antenna-tv.com/kadr-dok/index.m3u8
@@ -1180,9 +1156,6 @@ https://ucdn.beetv.kz/bpk-tv/000005449/tve/index.m3u8
 #EXTINF:-1 tvg-id="kinokomedia" tvg-name="Кинокомедия" tvg-logo="http://epg.one/img/821.png" group-title="Кино", КИНОКОМЕДИЯ
 #EXTGRP:Кино
 https://flussonic.mkpnet.ru/tv-937f4570528e773b/video.m3u8
-#EXTINF:-1 tvg-name="Киноменю" tvg-logo="https://avatars.mds.yandex.net/i?id=35f314f59887961a3f34aae4457b8f94_sr-9236689-images-thumbs&n=13" group-title="Кино", Киноменю HD
-#EXTGRP:Кино
-http://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 tvg-id="kinomiks" tvg-name="Киномикс" tvg-logo="http://epg.one/img/644.png" group-title="Кино", КИНОМИКС
 #EXTGRP:Кино
 http://185.121.1.163:8083/Kinomiks/index.m3u8
@@ -1195,9 +1168,6 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 tvg-id="kinosvidanie" tvg-name="Киносвидание" tvg-logo="http://epg.one/img/462.png" group-title="Кино", КИНОСВИДАНИЕ
 #EXTGRP:Кино
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
-#EXTINF:-1 tvg-id="kinosezon" tvg-name="КиноСезон" tvg-logo="https://epg.iptvx.one/picons/kinosezon.png" group-title="Кино", КиноСезон
-#EXTGRP:Кино
-http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1 tvg-id="kinosemiya" tvg-name="Киносемья" tvg-logo="http://epg.one/img/987.png" group-title="Кино", КИНОСЕМЬЯ
 #EXTGRP:Кино
 http://185.121.1.163:8083/Kinosemya/index.m3u8
@@ -1216,9 +1186,6 @@ http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 tvg-id="kinoxit" tvg-name="Кинохит" tvg-logo="http://epg.one/img/542.png" group-title="Кино", КИНОХИТ
 #EXTGRP:Кино
 https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
-#EXTINF:-1 tvg-id="klassika-kino" tvg-name="Классика Кино" tvg-logo="https://epg.iptvx.one/picons/klassika-kino.png" group-title="Кино", Классика Кино
-#EXTGRP:Кино
-http://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
 #EXTINF:-1 tvg-id="komedijnoe-hd" tvg-name="Комедийное HD" tvg-logo="http://epg.one/img/138.png" group-title="Кино", Комедийное HD
 #EXTGRP:Кино
 https://cdn.rostelekom-cdn.sbs/live/QLu5t22bTyPgpzz4.m3u8
@@ -1311,7 +1278,7 @@ https://stream.smotrim.ru/hls3/fasttv02/playlist_3.m3u8
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 #EXTINF:-1 tvg-id="sovkino" tvg-name="Советское кино" tvg-logo="http://epg.one/img/9399.png" group-title="Кино", Советское кино
 #EXTGRP:Кино
-http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+https://serv30.vintera.tv/dai/sovietmovs_dai_scte35/playlist.m3u8
 #EXTINF:-1 tvg-id="strashnoe-hd" tvg-name="Страшное HD" tvg-logo="http://epg.one/img/2857.png" group-title="Кино", Страшное HD
 #EXTGRP:Кино
 https://cdn.rostelekom-cdn.sbs/live/qlnnhvEaCWlR2oa9.m3u8
@@ -2032,9 +1999,6 @@ http://185.57.68.33/110/index.m3u8
 #EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3 HD" tvg-logo="http://epg.one/img/2005.png" group-title="Спорт", Матч! Футбол 3 HD
 #EXTGRP:Спорт
 http://176.100.46.245:90/matchfootball3/index.m3u8
-#EXTINF:-1 tvg-name="Медиа спорт" tvg-logo="https://avatars.mds.yandex.net/i?id=26dc1b054f57f5b6b17241e5f5e01a4d2a217923-13201131-images-thumbs&n=13" group-title="Спорт", Медиа спорт
-#EXTGRP:Спорт
-http://stitch.teletarget.ru/vintera/mediasport/index.m3u8
 #EXTINF:-1 tvg-id="okko-sport-2" tvg-name="Окко.Прайм Спорт" tvg-logo="http://epg.one/img/9324.png" group-title="Спорт", Окко Прайм Спорт HD
 #EXTGRP:Спорт
 https://cdn.rostelekom-cdn.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
@@ -2073,7 +2037,7 @@ https://tv.cdn.xsg.ge/gpb-2tv/tracks-v1a1/mono.ts.m3u8
 http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=380862&extension=ts
 #EXTINF:-1 tvg-id="espn-us" tvg-name="ESPN USA" tvg-logo="http://epg.one/img/6582.png" group-title="Спорт", ESPN HD US
 #EXTGRP:Спорт
-http://cord-cutter.net:8080/LeeAv21/AvantL12/14197
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="espn-u-us" tvg-name="ESPN U [US]" tvg-logo="http://epg.one/img/8396.png" group-title="Спорт", ESPNU HD US
 #EXTGRP:Спорт
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
