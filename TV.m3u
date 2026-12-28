@@ -868,6 +868,9 @@ https://iptv.prosto.tv/id301/video.m3u8
 #EXTINF:-1 tvg-name="Prosto Fishing" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00532.jpg" group-title="Познавательные", Prosto Fishing
 #EXTGRP:Познавательные
 https://iptv.prosto.tv/id532/video.m3u8
+#EXTINF:-1 tvg-name="Racer Select [us]" tvg-logo="https://i.imgur.com/CurtYvn.png" group-title="Познавательные", Racer Select US
+#EXTGRP:Познавательные
+https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="rtd-ru" tvg-name="RTД" tvg-logo="http://epg.one/img/2295.png" group-title="Познавательные", RT Док
 #EXTGRP:Познавательные
 https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
@@ -2179,6 +2182,15 @@ https://bl.rutube.ru/livestream/5f5dc9d64b43dfc740e92f2bdf2b0d38/index.m3u8?s=Yz
 #EXTINF:-1 tvg-id="sport-plus-kz" tvg-name="Sport+ Qazaqstan" tvg-logo="https://avatars.mds.yandex.net/i?id=c14e904d7639f1e1e2e3bf732a13b2cf_sr-4957269-images-thumbs&n=13" group-title="Спорт", Sport+ Qazaqstan
 #EXTGRP:Спорт
 https://ucdn.beetv.kz/bpk-tv/000008731/tve/index.m3u8
+#EXTINF:-1 tvg-id="sport-1-cz" tvg-name="Sport 1 [CZ]" tvg-logo="http://epg.one/img/9241.png" group-title="Спорт", Sport 1 CZ
+#EXTGRP:Спорт
+http://88.212.15.50/live/test_sport1_25p/playlist.m3u8
+#EXTINF:-1 tvg-id="sport-2-cz" tvg-name="Sport 2 [CZ]" tvg-logo="http://epg.one/img/9242.png" group-title="Спорт", Sport 2 CZ
+#EXTGRP:Спорт
+http://88.212.15.50/live/test_sport_2/playlist.m3u8
+#EXTINF:-1 tvg-name="Strongman [us]" tvg-logo="https://i.imgur.com/bVQBF6R.png" group-title="Спорт", Strongman US
+#EXTGRP:Спорт
+https://rightsboosterltd-scl-1-eu.rakuten.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Tennis+" tvg-logo="https://avatars.mds.yandex.net/i?id=26b7ad6af5b884c9d329427d05133b2d1e2ded89-4011855-images-thumbs&n=13" group-title="Спорт", Tennis+
 #EXTGRP:Спорт
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
