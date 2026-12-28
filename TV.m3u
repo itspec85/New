@@ -1135,6 +1135,9 @@ https://ucdn.beetv.kz/bpk-tv/000004582/tve/index.m3u8
 #EXTINF:-1 tvg-id="indiyskoe-kino" tvg-name="Индийское кино" tvg-logo="http://epg.one/img/798.png" group-title="Кино", ИНДИЙСКОЕ КИНО
 #EXTGRP:Кино
 http://188.113.190.12/329/index.m3u8
+#EXTINF:-1 tvg-id="zee-tv" tvg-name="Индия" tvg-logo="http://epg.one/img/2233.png" group-title="Кино", Индия
+#EXTGRP:Кино
+https://cdn.rostelekom-cdn.sbs/live/rLHeBq1GJuWriv-I.m3u8
 #EXTINF:-1 tvg-id="kineko" tvg-name="Кинеко" tvg-logo="http://epg.one/img/7314.png" group-title="Кино", Кинеко
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000008136/tve/index.m3u8
@@ -2251,6 +2254,9 @@ https://atomic.streamnet.ro/academia.m3u8
 #EXTINF:-1 tvg-id="bridge-tv-ruxit" tvg-name="Bridge TV Русский хит" tvg-logo="http://epg.one/img/591.png" group-title="Музыка", Bridge Русский хит
 #EXTGRP:Музыка
 https://cdn.rostelekom-cdn.sbs/live/zlln7vfar9f7OvPZ.m3u8
+#EXTINF:-1 tvg-id="bridge-tv-shlager" tvg-name="Bridge TV Шлягер" tvg-logo="http://epg.one/img/4621.png" group-title="Музыка", Bridge Шлягер
+#EXTGRP:Музыка
+http://45.67.32.9:8000/play/5014.m3u8
 #EXTINF:-1 tvg-id="bridge-tv-dance" tvg-name="Bridge TV Hits" tvg-logo="http://epg.one/img/2024.png" group-title="Музыка", Bridge Hits
 #EXTGRP:Музыка
 http://109.248.236.51/bridge_hits/tracks-v1a1/mono.m3u8
