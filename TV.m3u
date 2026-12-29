@@ -463,6 +463,9 @@ https://ucdn.beetv.kz/bpk-tv/000000815/tve/index.m3u8
 #EXTINF:-1 tvg-id="avto-plus" tvg-name="Авто Плюс" tvg-logo="http://epg.one/img/153.png" group-title="Познавательные", Авто Плюс
 #EXTGRP:Познавательные
 http://176.113.48.221:8986/133
+#EXTINF:-1 tvg-id="akwatv" tvg-name="Аква ТВ" tvg-logo="https://abc.doas.top/picons/akwatv.png" group-title="Познавательные", Аква ТВ
+#EXTGRP:Познавательные
+http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 tvg-id="anekdottv" tvg-name="Анекдот тв" tvg-logo="http://epg.one/img/2760.png" group-title="Познавательные", Анекдот тв
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001921/tve/index.m3u8
@@ -595,6 +598,9 @@ http://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 tvg-id="nasha-tema" tvg-name="Наша тема" tvg-logo="http://epg.one/img/2433.png" group-title="Познавательные", Наша тема
 #EXTGRP:Познавательные
 http://live-3.otcnet.ru/nashatema/index.m3u8
+#EXTINF:-1 tvg-id="neizvestnaya-planeta" tvg-name="Неизвестная Планета" tvg-logo="https://abc.doas.top/picons/neizvestnaya-planeta.png" group-title="Познавательные", Неизвестная Планета
+#EXTGRP:Познавательные
+https://stitch.teletarget.ru/peerstv/terra/index.m3u8
 #EXTINF:-1 tvg-id="neizvestnaya-rosia" tvg-name="Неизвестная Россия HD" tvg-logo="http://epg.one/img/9015.png" group-title="Познавательные", Неизвестная Россия HD
 #EXTGRP:Познавательные
 #EXTVLCOPT:http-user-agent=ntv
@@ -646,12 +652,18 @@ http://91.186.196.185/hls/hotels/stream.m3u8
 #EXTINF:-1 tvg-id="perec-int" tvg-name="Перец International" tvg-logo="http://epg.one/img/5651.png" group-title="Познавательные", Перец International
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001248/tve/index.m3u8
+#EXTINF:-1 tvg-id="perpetmobile" tvg-name="Перпетуум Мобиле" tvg-logo="https://abc.doas.top/picons/perpetmobile.png" group-title="Познавательные", Перпетуум Мобиле
+#EXTGRP:Познавательные
+http://stitch.teletarget.ru/vintera/perpetuummobile/index.m3u8
 #EXTINF:-1 tvg-id="ruskorabl" tvg-name="Плюс Минус 16" tvg-logo="https://avatars.mds.yandex.net/i?id=8e85facbd4eab232179d429a0c72fdb4d53c8e17-3809718-images-thumbs&n=13" group-title="Познавательные", Плюс Минус 16
 #EXTGRP:Познавательные
 http://media.16pm.ru/live/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="poexali" tvg-name="Поехали!" tvg-logo="http://epg.one/img/2350.png" group-title="Познавательные", Поехали!
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000002991/tve/index.m3u8
+#EXTINF:-1 tvg-id="poliottv" tvg-name="Полёт ТВ" tvg-logo="https://abc.doas.top/picons/poliottv.png" group-title="Познавательные", Полёт ТВ
+#EXTGRP:Познавательные
+http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 tvg-id="pro-business" tvg-name="ПРО бизнес" tvg-logo="http://epg.one/img/2753.png" group-title="Познавательные", ПРО Бизнес
 #EXTGRP:Познавательные
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
@@ -724,6 +736,9 @@ http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="telekafe" tvg-name="Телекафе" tvg-logo="http://epg.one/img/2304.png" group-title="Познавательные", Телекафе
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000000206/tve/index.m3u8
+#EXTINF:-1 tvg-id="terra-inkognita" tvg-name="Терра Инкогнита" tvg-logo="https://abc.doas.top/picons/terra-inkognita.png" group-title="Познавательные", Терра Инкогнита
+#EXTGRP:Познавательные
+http://stitch.teletarget.ru/vintera/terra/index.m3u8
 #EXTINF:-1 tvg-id="tochka-otryva" tvg-name="Точка отрыва" tvg-logo="http://epg.one/img/617.png" group-title="Познавательные", Точка отрыва
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000003208/tve/index.m3u8
@@ -736,6 +751,9 @@ http://176.113.48.221:8986/188
 #EXTINF:-1 tvg-id="uspex" tvg-name="Успех" tvg-logo="http://epg.one/img/2455.png" group-title="Познавательные", Успех
 #EXTGRP:Познавательные
 https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
+#EXTINF:-1 tvg-id="xo4u-vsio-znat" tvg-name="Хочу всё знать" tvg-logo="https://abc.doas.top/picons/xo4u-vsio-znat.png" group-title="Познавательные", Хочу всё знать
+#EXTGRP:Познавательные
+http://stitch.teletarget.ru/vintera/hochuvseznat/index.m3u8
 #EXTINF:-1 tvg-name="Царьград" tvg-logo="https://avatars.mds.yandex.net/i?id=46f33f09300ad809b1a94d9de4d261f806f8bc0c-5221767-images-thumbs&n=13" group-title="Познавательные", Царьград
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/91815da4edb167b5bd617bae490e57da/index.m3u8?s=fXjHoW_OCoImZKbWyv_iwQ&e=2074209247&scheme=https
@@ -796,6 +814,9 @@ https://ucdn.beetv.kz/bpk-tv/000000439/tve/index.m3u8
 #EXTINF:-1 tvg-id="fashion-tv" tvg-name="Fashion TV" tvg-logo="http://epg.one/img/8053.png" group-title="Познавательные", Fashion TV HD
 #EXTGRP:Познавательные
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
+#EXTINF:-1 tvg-id="foodman-club" tvg-name="Foodman.club" tvg-logo="https://avatars.mds.yandex.net/i?id=722aecbf598bb017d27db67e5a817c4eaff32dc1-4902542-images-thumbs&n=13" group-title="Познавательные", Foodman.club
+#EXTGRP:Познавательные
+http://stitch.teletarget.ru/vintera/joycook/index.m3u8
 #EXTINF:-1 tvg-id="fox-news-us" tvg-name="FOX NEWS CHANNEL FHD" tvg-logo="http://epg.one/img/6683.png" group-title="Познавательные", FOX NEWS CHANNEL FHD
 #EXTGRP:Познавательные
 http://tv14s.xyz:8080/4bYr9R/770632/135794
@@ -808,6 +829,9 @@ https://ucdn.beetv.kz/bpk-tv/000006639/tve/index.m3u8
 #EXTINF:-1 tvg-id="galaxy-tv" tvg-name="Galaxy TV" tvg-logo="http://epg.one/img/2418.png" group-title="Познавательные", Galaxy
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000000332/tve/index.m3u8
+#EXTINF:-1 tvg-id="hd-media" tvg-name="HD Медиа" tvg-logo="https://abc.doas.top/picons/hd-media.png" group-title="Познавательные", HD Медиа
+#EXTGRP:Познавательные
+https://stitch.teletarget.ru/peerstv/hdmedia/index.m3u8
 #EXTINF:-1 tvg-id="hgtv" tvg-name="HGTV [EU]" tvg-logo="http://epg.one/img/2377.png" group-title="Познавательные", HGTV HD
 #EXTGRP:Познавательные
 https://cdn.rostelekom-cdn.sbs/live/Hgjth2PMK3AbQ0K5.m3u8
@@ -907,6 +931,9 @@ https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=Tx
 #EXTINF:-1 tvg-id="tv-brics" tvg-name="TV BRICS" tvg-logo="https://iptvx.one/picons/tv-brics.png" group-title="Познавательные", TV BRICS
 #EXTGRP:Познавательные
 http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="tv-extra" tvg-name="TV Extra" tvg-logo="https://abc.doas.top/picons/tv-extra.png" group-title="Познавательные", TV Extra
+#EXTGRP:Познавательные
+https://stitch.teletarget.ru/peerstv/tvextra/index.m3u8
 #EXTINF:-1 tvg-id="viasat-explore" tvg-name="Viju Explore" tvg-logo="http://epg.one/img/521.png" group-title="Познавательные", Viju Explore
 #EXTGRP:Познавательные
 http://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
@@ -937,6 +964,9 @@ http://178.134.1.158:8081/zoopark/index.m3u8
 
 
 
+#EXTINF:-1 tvg-name="Азбука ТВ" tvg-logo="https://avatars.mds.yandex.net/i?id=2a000001a2b9649b0442b58f2559eaa8fad6-1604043-fast-images&n=13" group-title="Детские", Азбука ТВ
+#EXTGRP:Детские
+https://stitch.teletarget.ru/peerstv/azbukatv/index.m3u8
 #EXTINF:-1 tvg-id="v-gostiax-u-skazki" tvg-name="В гостях у сказки" tvg-logo="http://epg.one/img/2027.png" group-title="Детские", В гостях у сказки
 #EXTGRP:Детские
 https://ucdn.beetv.kz/bpk-tv/000002762/tve/index.m3u8
