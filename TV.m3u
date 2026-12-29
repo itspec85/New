@@ -571,6 +571,9 @@ https://cdn.rostelekom-cdn.sbs/live/wiHBNats6iy1Hsdh.m3u8
 #EXTINF:-1 tvg-id="mir-uvlecheniy" tvg-name="Кто куда" tvg-logo="http://epg.one/img/2467.png" group-title="Познавательные", Кто куда
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001377/tve/index.m3u8
+#EXTINF:-1 tvg-id="moto-drive" tvg-name="Мото Драйв ТВ" tvg-logo="https://avatars.mds.yandex.net/i?id=346bc5227396f846be954070b865ca5d8d09ee32-8485406-images-thumbs&n=13" group-title="Познавательные", Мото Драйв ТВ
+#EXTGRP:Познавательные
+http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
 #EXTINF:-1 tvg-id="moya-planeta" tvg-name="Моя Планета" tvg-logo="http://epg.one/img/675.png" group-title="Познавательные", Моя Планета
 #EXTGRP:Познавательные
 http://85.117.61.84/planeta/index.m3u8
@@ -2044,6 +2047,9 @@ http://185.57.68.33/110/index.m3u8
 #EXTINF:-1 tvg-id="match-football3" tvg-name="Матч! Футбол 3 HD" tvg-logo="http://epg.one/img/2005.png" group-title="Спорт", Матч! Футбол 3 HD
 #EXTGRP:Спорт
 http://176.100.46.245:90/matchfootball3/index.m3u8
+#EXTINF:-1 tvg-name="Медиа Спорт" tvg-logo="https://avatars.mds.yandex.net/i?id=cb7b9ab67b828eb6845667bc093d257a_sr-4290907-images-thumbs&n=13" group-title="Спорт", Медиа Спорт
+#EXTGRP:Спорт
+http://stitch.teletarget.ru/vintera/mediasport/index.m3u8
 #EXTINF:-1 tvg-id="okko-sport-2" tvg-name="Окко.Прайм Спорт" tvg-logo="http://epg.one/img/9324.png" group-title="Спорт", Окко Прайм Спорт HD
 #EXTGRP:Спорт
 https://cdn.rostelekom-cdn.sbs/live/Ay-_8Gy92G2EkRTU.m3u8
