@@ -1126,6 +1126,9 @@ https://cdn.rostelekom-cdn.sbs/live/lusklBRWZ8ZGm-N6.m3u8
 #EXTINF:-1 tvg-id="evrokino" tvg-name="Еврокино" tvg-logo="http://epg.one/img/352.png" group-title="Кино", Еврокино
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000000152/tve/index.m3u8
+#EXTINF:-1 tvg-id="zhyvoj" tvg-name="Живой" tvg-logo="https://abc.doas.top/picons/zhyvoj.png" group-title="Кино", Живой
+#EXTGRP:Кино
+https://stitch.teletarget.ru/peerstv/mdprod/index.m3u8
 #EXTINF:-1 tvg-name="ЗОВ ТВ" tvg-logo="https://i.postimg.cc/P5MBds1G/1.png" group-title="Кино", ЗОВ ТВ
 #EXTGRP:Кино
 https://183.giatvcdn.com/giatv/giatv-tvzovlivestream/tvzovlivestream/playlist.m3u8
