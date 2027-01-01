@@ -216,6 +216,9 @@ http://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
 #EXTINF:-1 tvg-id="pervy" tvg-name="Первый канал HD" tvg-logo="http://epg.one/img/983.png" group-title="Россия", Первый канал FHD
 #EXTGRP:Россия
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=bL7xY2b2QJQGUdTyzW4Mqg&e=2074209214&scheme=https
+#EXTINF:-1 tvg-id="pervy-kanal-eu" tvg-name="Первый канал Европа" tvg-logo="http://epg.one/img/4830.png" group-title="Россия", Первый канал Европа
+#EXTGRP:Россия
+https://streaming.thestream.cyou/live/210.m3u8
 #EXTINF:-1 tvg-id="pervy-kanal-csi" tvg-name="Первый канал СНГ" tvg-logo="http://epg.one/img/146.png" group-title="Россия", Первый канал СНГ
 #EXTGRP:Россия
 https://ucdn.beetv.kz/bpk-tv/000001227/tve/index.m3u8
@@ -376,7 +379,7 @@ http://cdn2.ntv.ru/ntv4/tracks-v1a1/mono.m3u8
 #EXTGRP:Россия плюсовые
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
 https://cdn.ntv.ru/ntv7/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 tvg-id="pervy-pl9" tvg-name="Первый канал +9" tvg-logo="http://epg.one/img/3025.png" group-title="Россия плюсовые", Первый канал +9
+#EXTINF:-1 tvg-id="pervy-pl8" tvg-name="Первый канал +8" tvg-logo="http://epg.one/img/3027.png" group-title="Россия плюсовые", Первый канал +8
 #EXTGRP:Россия плюсовые
 http://188.113.190.13/1/video.m3u8
 #EXTINF:-1 tvg-id="piatnica-pl4" tvg-name="Пятница +4" tvg-logo="http://epg.one/img/3017.png" group-title="Россия плюсовые", Пятница +4
@@ -1345,6 +1348,12 @@ https://ucdn.beetv.kz/bpk-tv/000000213/tve/index.m3u8
 #EXTINF:-1 tvg-id="sony-scifi" tvg-name=".sci-fi" tvg-logo="http://epg.one/img/516.png" group-title="Кино", .sci-fi
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000000134/tve/index.m3u8
+#EXTINF:-1 tvg-id="4ever-drama" tvg-name="4ever Drama" tvg-logo="http://epg.one/img/9149.png" group-title="Кино", 4ever Drama
+#EXTGRP:Кино
+http://195.189.60.252:13012/play/s918/index.m3u8
+#EXTINF:-1 tvg-id="4ever-theater" tvg-name="4ever Theater" tvg-logo="http://epg.one/img/11864.png" group-title="Кино", 4ever Theater
+#EXTGRP:Кино
+http://195.189.60.252:13012/play/s919/index.m3u8
 #EXTINF:-1 tvg-id="amedia1" tvg-name="Amedia 1" tvg-logo="http://epg.one/img/1371.png" group-title="Кино", Amedia 1
 #EXTGRP:Кино
 https://ucdn.beetv.kz/bpk-tv/000000710/tve/index.m3u8
