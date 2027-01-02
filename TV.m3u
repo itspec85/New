@@ -517,6 +517,9 @@ https://ucdn.beetv.kz/bpk-tv/000000146/tve/index.m3u8
 #EXTINF:-1 tvg-id="drive" tvg-name="Драйв" tvg-logo="http://epg.one/img/2443.png" group-title="Познавательные", Драйв
 #EXTGRP:Познавательные
 http://tv.ttk.mx:9039
+#EXTINF:-1 tvg-id="eda" tvg-name="Еда" tvg-logo="http://epg.one/img/7614.png" group-title="Познавательные", Еда
+#EXTGRP:Познавательные
+http://88.218.242.237:8001/eda
 #EXTINF:-1 tvg-id="eda-hd-int" tvg-name="Еда Премиум Международный" tvg-logo="http://epg.one/img/930.png" group-title="Познавательные", Еда Премиум Международный
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000000588/tve/index.m3u8
@@ -571,6 +574,12 @@ https://cdn.rostelekom-cdn.sbs/live/wiHBNats6iy1Hsdh.m3u8
 #EXTINF:-1 tvg-id="mir-uvlecheniy" tvg-name="Кто куда" tvg-logo="http://epg.one/img/2467.png" group-title="Познавательные", Кто куда
 #EXTGRP:Познавательные
 https://ucdn.beetv.kz/bpk-tv/000001377/tve/index.m3u8
+#EXTINF:-1 tvg-id="kuxnia-tv" tvg-name="Кухня ТВ" tvg-logo="http://epg.one/img/614.png" group-title="Познавательные", Кухня ТВ
+#EXTGRP:Познавательные
+http://91.205.196.18:8000/play/a02b
+#EXTINF:-1 tvg-name="Магнат" tvg-logo="https://avatars.mds.yandex.net/i?id=404a48f273c08051b80f5d324a1a60ec68f2cf45-5423691-images-thumbs&n=13" group-title="Познавательные", Магнат
+#EXTGRP:Познавательные
+http://88.218.242.237:8001/Magnat_HD
 #EXTINF:-1 tvg-id="moto-drive" tvg-name="Мото Драйв ТВ" tvg-logo="https://avatars.mds.yandex.net/i?id=346bc5227396f846be954070b865ca5d8d09ee32-8485406-images-thumbs&n=13" group-title="Познавательные", Мото Драйв ТВ
 #EXTGRP:Познавательные
 http://stitch.teletarget.ru/vintera/motodrive/index.m3u8
@@ -637,6 +646,9 @@ http://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 tvg-id="oxota-i-rybalka" tvg-name="Охота и Рыбалка" tvg-logo="http://epg.one/img/2419.png" group-title="Познавательные", Охота и Рыбалка
 #EXTGRP:Познавательные
 http://185.121.1.163:8083/OhotaRybalka/index.m3u8
+#EXTINF:-1 tvg-id="oxotnik-i-rybolov-hd" tvg-name="Охотник и рыболов HD" tvg-logo="http://epg.one/img/1681.png" group-title="Познавательные", Охотник и рыболов HD
+#EXTGRP:Познавательные
+http://91.205.196.18:8000/play/a028
 #EXTINF:-1 tvg-id="oxotnik-i-rybolov-int" tvg-name="Охотник и Рыболов International" tvg-logo="https://epg.iptvx.one/picons/oxotnik-i-rybolov-int.png" group-title="Познавательные", Охотник и Рыболов International
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=k3XzMAcprnWLf7qzlawecA&e=2074209218&scheme=https
@@ -850,6 +862,9 @@ http://88.212.15.50/live/test_history/playlist.m3u8
 #EXTINF:-1 tvg-id="h2-pl" tvg-name="History2 [PL]" tvg-logo="http://epg.one/img/2356.png" group-title="Познавательные", History2
 #EXTGRP:Познавательные
 http://88.212.15.50/live/test_h2/playlist.m3u8
+#EXTINF:-1 tvg-id="the-explorers" tvg-name="The Explorers" tvg-logo="http://epg.one/img/9082.png" group-title="Познавательные", The Explorers
+#EXTGRP:Познавательные
+http://88.218.242.237:8001/The_Explorers_HD
 #EXTINF:-1 tvg-id="id-xtra-eu" tvg-name="ID Xtra Европа" tvg-logo="http://epg.one/img/2507.png" group-title="Познавательные", Investigation Discovery
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=9ph2oHgOlcHHzCR4_0qHTg&e=2096374996&scheme=https
