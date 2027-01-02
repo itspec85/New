@@ -727,6 +727,9 @@ https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8
 #EXTINF:-1 tvg-id="soyuz" tvg-name="Союз" tvg-logo="http://epg.one/img/2448.png" group-title="Познавательные", Союз
 #EXTGRP:Познавательные
 http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-id="sojuzny" tvg-name="Союзный" tvg-logo="http://epg.one/img/2294.png" group-title="Познавательные", Союзный
+#EXTGRP:Познавательные
+https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=y7OU2vJnlsgMlzX8tj1IAw&e=2098833114&scheme=https
 #EXTINF:-1 tvg-name="ТАЙНА" tvg-logo="https://avatars.mds.yandex.net/i?id=a3ce765618f5812d791ec3e0362b8df7_sr-4553150-images-thumbs&n=13" group-title="Познавательные", ТАЙНА
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=v4oWHmeWLxRXizdT4iMNCg&e=2074209219&scheme=https
@@ -946,6 +949,9 @@ https://ucdn.beetv.kz/bpk-tv/000001498/tve/index.m3u8
 #EXTINF:-1 tvg-id="tlc" tvg-name="TLC" tvg-logo="http://epg.one/img/2345.png" group-title="Познавательные", TLC HD
 #EXTGRP:Познавательные
 https://bl.rutube.ru/livestream/7c3d1a4cc0b4dff1176aa2dbb0b90000/index.m3u8?s=TxBVz6mbvHUETLQSTnOgpA&e=2087864590&scheme=https
+#EXTINF:-1 tvg-name="Top Doc" tvg-logo="https://avatars.mds.yandex.net/i?id=a4c531e1e6f7340040dc51d83f8a2c3d-2958044-images-thumbs&n=13" group-title="Познавательные", Top Doc
+#EXTGRP:Познавательные
+http://91.205.196.18:8000/play/a03g
 #EXTINF:-1 tvg-id="tv-brics" tvg-name="TV BRICS" tvg-logo="https://iptvx.one/picons/tv-brics.png" group-title="Познавательные", TV BRICS
 #EXTGRP:Познавательные
 http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
